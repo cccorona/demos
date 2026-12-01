@@ -1,6 +1,6 @@
 # Demos conceptuales
 
-Tres páginas de una sola vista para negocios locales. No son sitios oficiales. GitHub Pages, rama `main`, carpeta raíz:
+Tres páginas de una sola vista para negocios locales, preparadas por Augusto Corona, desarrollador web. No son sitios oficiales. GitHub Pages, rama `main`, carpeta raíz:
 
 - https://cccorona.github.io/demos/
 - https://cccorona.github.io/demos/salon-brindis/

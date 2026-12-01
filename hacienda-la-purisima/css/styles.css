@@ -297,6 +297,8 @@ h1, h2 {
 .postal--mini {
   display: inline-block;
   margin-top: 16px;
+  justify-self: start;
+  width: fit-content;
 }
 
 .postal--mini img { width: 160px; height: auto; }
@@ -486,7 +488,7 @@ legend, .line > label { font-weight: 600; }
 
 .aside {
   margin: 8px 0 0;
-  color: var(--piedra);
+  color: #5F5B55;
   font-size: 15px;
 }
 
