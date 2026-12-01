@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Marca tipográfica de la demo. No es el logotipo del negocio. -->
+  <rect width="32" height="32" rx="16" fill="#2B1237"/>
+  <circle cx="16" cy="14" r="4" fill="none" stroke="#F2DFB5" stroke-width="1.6"/>
+  <circle cx="11" cy="20" r="1.4" fill="#F7C6D9"/>
+  <circle cx="21" cy="21" r="1" fill="#F2DFB5"/>
+</svg>
