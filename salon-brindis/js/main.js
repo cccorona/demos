@@ -1,328 +1,107 @@
-/* Demo conceptual CC-2026-005. Nada se guarda ni se envía a un servidor.
-   whatsappNumber vacío: solo vista previa. Formato válido: 52 y 10 dígitos. */
+/* Cotización por WhatsApp. Misma regla en las tres demos:
+   whatsappNumber vacío o demo true → no se arma ninguna URL.
+   Número 52 y 10 dígitos, con demo false → abre wa.me.
+   El mensaje no lleva prefijo. */
 const CONFIG = {
   whatsappNumber: "",
-  businessName: "Salón Brindis",
   demo: true,
 };
 
-const MONTHS = [
-  "enero", "febrero", "marzo", "abril", "mayo", "junio",
-  "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre",
-];
+const form = document.querySelector("#form");
+const fecha = document.querySelector("#fecha");
+const sinFecha = document.querySelector("#sin-fecha");
+const invitados = document.querySelector("#invitados");
+const errorBox = document.querySelector("#form-error");
+const sheet = document.querySelector("#sheet");
+const sheetMsg = document.querySelector("#sheet-msg");
+const copyBtn = document.querySelector("#copy");
+const dock = document.querySelector(".dock");
+const chapters = [...document.querySelectorAll(".chapter")];
+const segs = [...document.querySelectorAll(".stories-bar span")];
 
-function prefersReducedMotion() {
-  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+sinFecha.addEventListener("change", () => {
+  fecha.disabled = sinFecha.checked;
+  if (sinFecha.checked) fecha.value = "";
+});
+
+document.querySelector("#minus").addEventListener("click", () => nudge(-10));
+document.querySelector("#plus").addEventListener("click", () => nudge(10));
+
+function nudge(delta) {
+  const current = parseInt(invitados.value, 10);
+  const base = Number.isFinite(current) ? current : 0;
+  const next = Math.max(0, base + delta);
+  invitados.value = next ? String(next) : "";
 }
 
 function validWhatsapp(value) {
-  if (value == null) return "";
-  const digits = String(value).replace(/\D/g, "");
+  const digits = String(value || "").replace(/\D/g, "");
   return /^52\d{10}$/.test(digits) ? digits : "";
 }
 
-function formatDate(value) {
-  if (!value) return "por definir";
-  const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value);
-  if (!match) return "por definir";
-  const month = MONTHS[Number(match[2]) - 1];
-  const day = Number(match[3]);
-  if (!month || day < 1 || day > 31) return "por definir";
-  return day + " de " + month + " de " + match[1];
+function formatFecha() {
+  if (sinFecha.checked || !fecha.value) return "por definir";
+  const [y, m, d] = fecha.value.split("-");
+  if (!y || !m || !d) return "por definir";
+  return d + "/" + m + "/" + y;
 }
 
-function selectedValue(name) {
-  const input = document.querySelector('input[name="' + name + '"]:checked');
-  return input ? input.value : "";
+function showError(text) {
+  errorBox.hidden = !text;
+  errorBox.textContent = text || "";
 }
-
-function syncChips(scope) {
-  scope.querySelectorAll(".chip").forEach((chip) => {
-    const input = chip.querySelector("input");
-    if (input) chip.classList.toggle("is-on", input.checked);
-  });
-}
-
-function buildMessage() {
-  const tipo = selectedValue("tipo") || "por definir";
-  const fecha = formatDate(document.getElementById("fecha").value);
-  const rango = selectedValue("rango") || "por definir";
-  const nombre = document.getElementById("nombre").value.replace(/\s+/g, " ").trim() || "por definir";
-  return (
-    "Hola, quiero cotizar un evento en Salón Brindis. Evento: " + tipo +
-    ". Fecha tentativa: " + fecha +
-    ". Invitados aprox.: " + rango +
-    ". Nombre: " + nombre + "."
-  );
-}
-
-function visibleFocusable(root) {
-  return [...root.querySelectorAll("button, [href], input, select, textarea, [tabindex]:not([tabindex='-1'])")]
-    .filter((el) => !el.disabled && el.getClientRects().length > 0);
-}
-
-let lastFocus = null;
-
-function setPageInert(on) {
-  document.querySelectorAll("[data-inert]").forEach((el) => {
-    el.inert = on;
-  });
-}
-
-function openModal(modal) {
-  lastFocus = document.activeElement;
-  modal.hidden = false;
-  setPageInert(true);
-  document.body.classList.add("no-scroll");
-  const items = visibleFocusable(modal);
-  (items[0] || modal.querySelector("[role='dialog']")).focus();
-
-  function onKey(event) {
-    if (event.key === "Escape") {
-      event.preventDefault();
-      closeModal(modal);
-      return;
-    }
-    if (event.key !== "Tab") return;
-    const focusable = visibleFocusable(modal);
-    if (!focusable.length) return;
-    const first = focusable[0];
-    const last = focusable[focusable.length - 1];
-    if (event.shiftKey && document.activeElement === first) {
-      event.preventDefault();
-      last.focus();
-    } else if (!event.shiftKey && document.activeElement === last) {
-      event.preventDefault();
-      first.focus();
-    }
-  }
-
-  modal._onKey = onKey;
-  document.addEventListener("keydown", onKey);
-}
-
-function closeModal(modal) {
-  if (modal.hidden) return;
-  modal.hidden = true;
-  document.removeEventListener("keydown", modal._onKey);
-  if (!document.querySelector(".modal:not([hidden])")) {
-    setPageInert(false);
-    document.body.classList.remove("no-scroll");
-  }
-  if (lastFocus && typeof lastFocus.focus === "function") lastFocus.focus();
-}
-
-function openPreview(text) {
-  document.getElementById("preview-text").textContent = text;
-  document.getElementById("preview-status").textContent = "";
-  openModal(document.getElementById("preview"));
-}
-
-async function copyText(text) {
-  try {
-    await navigator.clipboard.writeText(text);
-    return true;
-  } catch (error) {
-    try {
-      const area = document.createElement("textarea");
-      area.value = text;
-      area.setAttribute("readonly", "");
-      area.style.position = "fixed";
-      area.style.left = "-9999px";
-      document.body.appendChild(area);
-      area.select();
-      const ok = document.execCommand("copy");
-      area.remove();
-      return ok;
-    } catch (fallbackError) {
-      return false;
-    }
-  }
-}
-
-function deliver(message) {
-  const text = (CONFIG.demo ? "[Demo de CC Studio] " : "") + message;
-  const number = validWhatsapp(CONFIG.whatsappNumber);
-  if (!number) {
-    openPreview(text);
-    return;
-  }
-  const url = "https://wa.me/" + number + "?text=" + encodeURIComponent(text);
-  window.open(url, "_blank", "noopener,noreferrer");
-}
-
-function measureChrome() {
-  const band = document.getElementById("band");
-  const nav = document.querySelector(".nav");
-  const bandH = band.hidden ? 0 : band.getBoundingClientRect().height;
-  document.documentElement.style.setProperty("--band-h", bandH + "px");
-  document.documentElement.style.setProperty("--nav-h", nav.getBoundingClientRect().height + "px");
-}
-
-function closeMenu() {
-  const nav = document.querySelector(".nav");
-  const toggle = document.querySelector(".nav__toggle");
-  nav.classList.remove("is-open");
-  toggle.setAttribute("aria-expanded", "false");
-  toggle.setAttribute("aria-label", "Abrir menú");
-}
-
-const form = document.getElementById("quote-form");
-const tipoError = document.getElementById("tipo-error");
-
-document.getElementById("dismiss-band").addEventListener("click", () => {
-  document.getElementById("band").hidden = true;
-  measureChrome();
-});
-
-document.querySelector(".nav__toggle").addEventListener("click", () => {
-  const nav = document.querySelector(".nav");
-  const toggle = document.querySelector(".nav__toggle");
-  const open = nav.classList.toggle("is-open");
-  toggle.setAttribute("aria-expanded", String(open));
-  toggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
-  if (open) {
-    const first = nav.querySelector(".menu a");
-    if (first) first.focus();
-  }
-});
-
-document.querySelectorAll(".menu a").forEach((link) => {
-  link.addEventListener("click", closeMenu);
-});
-
-document.addEventListener("keydown", (event) => {
-  if (event.key === "Escape" && document.querySelector(".nav").classList.contains("is-open")) {
-    closeMenu();
-    document.querySelector(".nav__toggle").focus();
-  }
-});
-
-document.querySelectorAll(".event-card").forEach((card) => {
-  card.addEventListener("click", () => {
-    const value = card.getAttribute("data-tipo");
-    const input = form.querySelector('input[name="tipo"][value="' + value + '"]');
-    if (input) input.checked = true;
-    syncChips(form);
-    document.querySelectorAll(".event-card").forEach((el) => {
-      const on = el === card;
-      el.classList.toggle("is-selected", on);
-      el.setAttribute("aria-pressed", on ? "true" : "false");
-    });
-    tipoError.hidden = true;
-    document.getElementById("pick-status").textContent = "Elegiste " + value + " para la cotización.";
-  });
-});
-
-form.addEventListener("change", () => {
-  syncChips(form);
-  if (selectedValue("tipo")) tipoError.hidden = true;
-});
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
-  if (!selectedValue("tipo")) {
-    tipoError.hidden = false;
-    const first = form.querySelector('input[name="tipo"]');
-    if (first) first.focus();
+  const tipo = (form.querySelector('input[name="tipo"]:checked') || {}).value || "";
+  const nombre = document.querySelector("#nombre").value.trim().replace(/\s+/g, " ");
+  const n = parseInt(invitados.value, 10);
+  if (!tipo) return showError("Elige qué celebras.");
+  if (!sinFecha.checked && !fecha.value) return showError("Indica una fecha o marca que aún no la tienes.");
+  if (!Number.isFinite(n) || n < 1) return showError("Indica los invitados aproximados.");
+  if (!nombre) return showError("Escribe tu nombre.");
+  showError("");
+  const message = "Hola, quiero cotizar en Salón Brindis. Evento: " + tipo + ". Fecha: " + formatFecha() + ". Invitados aprox.: " + n + ". Soy " + nombre + ".";
+  const number = validWhatsapp(CONFIG.whatsappNumber);
+  if (!number || CONFIG.demo) {
+    sheetMsg.textContent = message;
+    copyBtn.textContent = "Copiar mensaje";
+    if (!sheet.open) sheet.showModal();
     return;
   }
-  tipoError.hidden = true;
-  deliver(buildMessage());
+  const url = "https://wa.me/" + number + "?text=" + encodeURIComponent(message);
+  window.open(url, "_blank", "noopener");
 });
 
-document.querySelectorAll(".modal").forEach((modal) => {
-  modal.addEventListener("click", (event) => {
-    if (event.target === modal) closeModal(modal);
-  });
-  modal.querySelectorAll("[data-close]").forEach((button) => {
-    button.addEventListener("click", () => closeModal(modal));
-  });
-});
-
-document.getElementById("preview-copy").addEventListener("click", async () => {
-  const text = document.getElementById("preview-text").textContent;
-  const ok = await copyText(text);
-  const status = document.getElementById("preview-status");
-  if (ok) {
-    status.textContent = "Mensaje copiado.";
-    return;
+copyBtn.addEventListener("click", async () => {
+  const text = sheetMsg.textContent;
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch (err) {
+    const area = document.createElement("textarea");
+    area.value = text;
+    document.body.appendChild(area);
+    area.select();
+    document.execCommand("copy");
+    area.remove();
   }
-  status.textContent = "No se pudo copiar solo. El mensaje quedó seleccionado.";
-  const node = document.getElementById("preview-text");
-  const range = document.createRange();
-  range.selectNodeContents(node);
-  const selection = window.getSelection();
-  selection.removeAllRanges();
-  selection.addRange(range);
+  copyBtn.textContent = "Mensaje copiado";
 });
 
-const gallery = [...document.querySelectorAll("[data-gallery]")];
-let galleryIndex = 0;
+document.querySelector("#sheet-close").addEventListener("click", () => sheet.close());
 
-function renderGallery() {
-  const total = gallery.length;
-  document.getElementById("lb-title").textContent = "Foto del salón: pendiente";
-  document.getElementById("lb-count").textContent = (galleryIndex + 1) + " de " + total;
-  document.getElementById("lb-prev").disabled = galleryIndex === 0;
-  document.getElementById("lb-next").disabled = galleryIndex === total - 1;
-}
-
-function stepGallery(delta) {
-  galleryIndex = Math.max(0, Math.min(gallery.length - 1, galleryIndex + delta));
-  renderGallery();
-}
-
-gallery.forEach((item, index) => {
-  item.addEventListener("click", () => {
-    galleryIndex = index;
-    renderGallery();
-    openModal(document.getElementById("lightbox"));
-  });
-});
-
-document.getElementById("lb-prev").addEventListener("click", () => stepGallery(-1));
-document.getElementById("lb-next").addEventListener("click", () => stepGallery(1));
-
-document.getElementById("lightbox").addEventListener("keydown", (event) => {
-  if (event.key === "ArrowRight") stepGallery(1);
-  if (event.key === "ArrowLeft") stepGallery(-1);
-});
-
-const strip = document.querySelector(".strip");
-strip.addEventListener("keydown", (event) => {
-  if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
-  const buttons = [...strip.querySelectorAll("button")];
-  const current = buttons.indexOf(document.activeElement);
-  if (current < 0) return;
-  event.preventDefault();
-  const next = event.key === "ArrowRight"
-    ? Math.min(buttons.length - 1, current + 1)
-    : Math.max(0, current - 1);
-  buttons[next].focus();
-});
-
-const dock = document.querySelector(".dock");
 if ("IntersectionObserver" in window) {
-  const observer = new IntersectionObserver((entries) => {
+  const chapterWatch = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
-      dock.classList.toggle("is-hidden", entry.isIntersecting);
+      if (!entry.isIntersecting) return;
+      const index = chapters.indexOf(entry.target);
+      segs.forEach((seg, i) => seg.classList.toggle("is-done", i <= index));
     });
-  }, { threshold: 0.35 });
-  observer.observe(document.getElementById("quote-form"));
+  }, { threshold: 0.55 });
+  chapters.forEach((chapter) => chapterWatch.observe(chapter));
+
+  const quoteWatch = new IntersectionObserver(([entry]) => {
+    dock.classList.toggle("is-hidden", entry.isIntersecting);
+  }, { threshold: 0.28 });
+  quoteWatch.observe(document.querySelector("#cotizar"));
 }
-
-document.querySelectorAll('a[href^="#"]').forEach((link) => {
-  link.addEventListener("click", (event) => {
-    const id = link.getAttribute("href").slice(1);
-    const target = document.getElementById(id);
-    if (!target) return;
-    event.preventDefault();
-    target.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
-  });
-});
-
-syncChips(form);
-measureChrome();
-window.addEventListener("resize", measureChrome);
-if (document.fonts && document.fonts.ready) document.fonts.ready.then(measureChrome);
