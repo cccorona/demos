@@ -403,7 +403,7 @@ legend, .field > label { font-weight: 600; }
   font-weight: 400;
 }
 
-.check input { width: 22px; height: 22px; accent-color: var(--bosque); }
+.check input { width: 22px; height: 22px; min-height: 0; accent-color: var(--bosque); }
 
 .foot {
   padding: 8px 16px 24px;
