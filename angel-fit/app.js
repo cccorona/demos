@@ -21,20 +21,37 @@
   // Class category filter
   const filterBtns = Array.from(document.querySelectorAll(".filter-pill"));
   const classCards = Array.from(document.querySelectorAll(".class-card"));
+  function applyClassFilter(filter) {
+    filterBtns.forEach((b) => {
+      const active = (b.dataset.filter || "all") === filter;
+      b.classList.toggle("is-active", active);
+      b.setAttribute("aria-selected", String(active));
+    });
+
+    classCards.forEach((card) => {
+      const match = filter === "all" || card.dataset.category === filter;
+      card.classList.toggle("is-hidden", !match);
+    });
+  }
 
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
-      const filter = btn.dataset.filter || "all";
-      filterBtns.forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
+      applyClassFilter(btn.dataset.filter || "all");
+    });
+  });
 
-      classCards.forEach((card) => {
-        const match = filter === "all" || card.dataset.category === filter;
-        card.classList.toggle("is-hidden", !match);
-      });
+  // Phones open on the signature Cardio & Bici set (data-filter="cardio").
+  // Desktop keeps "Todas (10)" from the markup.
+  if (window.innerWidth < 640) {
+    applyClassFilter("cardio");
+  }
+
+  // "Ver las 10 clases" must reveal every discipline, even on mobile.
+  document.querySelectorAll('a[href="#clases"]').forEach((link) => {
+    const label = (link.textContent || "").replace(/\s+/g, " ").trim();
+    if (label !== "Ver las 10 clases") return;
+    link.addEventListener("click", () => {
+      applyClassFilter("all");
     });
   });
 
