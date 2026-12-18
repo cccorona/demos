@@ -1,16 +1,17 @@
 # Demos conceptuales
 
-Cuatro páginas de una sola vista para negocios locales. No son sitios oficiales. GitHub Pages, rama `main`, carpeta raíz:
+Cinco páginas de una sola vista para negocios locales. No son sitios oficiales. GitHub Pages, rama `main`, carpeta raíz:
 
 - https://cccorona.github.io/demos/
 - https://cccorona.github.io/demos/salon-brindis/
 - https://cccorona.github.io/demos/hacienda-la-purisima/
 - https://cccorona.github.io/demos/la-loma/
 - https://cccorona.github.io/demos/angel-fit/
+- https://cccorona.github.io/demos/avilas-studio/
 
 El índice y las demos llevan `noindex, nofollow`. `.nojekyll` hace que Pages sirva los archivos tal cual.
 
-Cada página tiene su propio HTML, CSS y JavaScript. No comparten plantilla. Salón Brindis, Hacienda La Purísima y La Loma comparten la regla de cotización por WhatsApp. Angel Fit trae sus enlaces de WhatsApp ya escritos en el HTML.
+Cada página tiene su propio HTML, CSS y JavaScript. No comparten plantilla. Salón Brindis, Hacienda La Purísima y La Loma comparten la regla de cotización por WhatsApp. Angel Fit y Avilas Studio traen sus enlaces de WhatsApp ya escritos en el HTML.
 
 ## WhatsApp de cotización
 
@@ -37,6 +38,8 @@ En Salón Brindis, Hacienda La Purísima y La Loma, WebP en `img/`, con una vari
 
 Angel Fit usa JPG en `angel-fit/assets/`: fotos del estudio, íconos y `og-image.jpg`.
 
+Avilas Studio usa WebP en `avilas-studio/assets/img/`, más íconos, `favicon.svg` y `og-image.jpg` en la raíz de la carpeta.
+
 ## Fuentes
 
-Google Fonts: Anton y Manrope (Brindis), DM Serif Display y Libre Franklin (La Purísima), Cormorant Garamond y Figtree (La Loma), Barlow Condensed y Plus Jakarta Sans (Angel Fit).
+Google Fonts: Anton y Manrope (Brindis), DM Serif Display y Libre Franklin (La Purísima), Cormorant Garamond y Figtree (La Loma), Barlow Condensed y Plus Jakarta Sans (Angel Fit). Avilas Studio sirve Cormorant Garamond, Plus Jakarta Sans y Parisienne desde `avilas-studio/fonts/` (woff2).
