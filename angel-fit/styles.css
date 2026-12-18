@@ -89,17 +89,6 @@ button {
   border-radius: 8px;
 }
 
-.demo-banner {
-  margin: 0;
-  padding: 7px 14px;
-  background: var(--lime);
-  color: var(--ink-dark);
-  font-size: 13px;
-  line-height: 1.35;
-  text-align: center;
-  font-weight: 600;
-}
-
 .container {
   width: 100%;
   max-width: 1160px;
@@ -1408,19 +1397,6 @@ button {
    3. .schedule-grid used implicit auto track (min-width:auto) sized by
       the 2-col .time-slots min-content -> cards 332px wide at 320px.
    ============================================================ */
-
-/* Demo banner injected on GitHub Pages (cccorona/demos) */
-.demo-banner {
-  margin: 0;
-  padding: 7px 14px;
-  background: var(--lime);
-  color: var(--ink-dark);
-  font-size: 12.5px;
-  line-height: 1.35;
-  text-align: center;
-  font-weight: 600;
-  overflow-wrap: anywhere;
-}
 
 /* Let buttons wrap instead of forcing the page wider */
 .btn {
