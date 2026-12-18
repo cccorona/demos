@@ -1,19 +1,20 @@
 # Demos conceptuales
 
-Tres páginas de una sola vista para negocios locales. No son sitios oficiales. GitHub Pages, rama `main`, carpeta raíz:
+Cuatro páginas de una sola vista para negocios locales. No son sitios oficiales. GitHub Pages, rama `main`, carpeta raíz:
 
 - https://cccorona.github.io/demos/
 - https://cccorona.github.io/demos/salon-brindis/
 - https://cccorona.github.io/demos/hacienda-la-purisima/
 - https://cccorona.github.io/demos/la-loma/
+- https://cccorona.github.io/demos/angel-fit/
 
-El índice y las tres demos llevan `noindex, nofollow`. `.nojekyll` hace que Pages sirva los archivos tal cual.
+El índice y las demos llevan `noindex, nofollow`. `.nojekyll` hace que Pages sirva los archivos tal cual.
 
-Cada página tiene su propio HTML, CSS y JavaScript. No comparten plantilla. Lo único en común es la regla de cotización por WhatsApp.
+Cada página tiene su propio HTML, CSS y JavaScript. No comparten plantilla. Salón Brindis, Hacienda La Purísima y La Loma comparten la regla de cotización por WhatsApp. Angel Fit trae sus enlaces de WhatsApp ya escritos en el HTML.
 
 ## WhatsApp de cotización
 
-Al inicio de `js/main.js`:
+En Salón Brindis, Hacienda La Purísima y La Loma, al inicio de `js/main.js`:
 
 ```js
 const CONFIG = {
@@ -32,8 +33,10 @@ Ejemplo de formato, no es un número real: `525512345678`.
 
 ## Fotos
 
-WebP en `img/` de cada demo, con una variante de 800 px para `srcset`. Son fotos públicas que el propio negocio subió a directorios. El pie dice «Fotos: publicadas por el negocio».
+En Salón Brindis, Hacienda La Purísima y La Loma, WebP en `img/`, con una variante de 800 px para `srcset`. Son fotos públicas que el propio negocio subió a directorios. El pie dice «Fotos: publicadas por el negocio».
+
+Angel Fit usa JPG en `angel-fit/assets/`: fotos del estudio, íconos y `og-image.jpg`.
 
 ## Fuentes
 
-Google Fonts: Anton y Manrope (Brindis), DM Serif Display y Libre Franklin (La Purísima), Cormorant Garamond y Figtree (La Loma).
+Google Fonts: Anton y Manrope (Brindis), DM Serif Display y Libre Franklin (La Purísima), Cormorant Garamond y Figtree (La Loma), Barlow Condensed y Plus Jakarta Sans (Angel Fit).

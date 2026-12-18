@@ -1,0 +1,22 @@
+{
+  "name": "Angel Fit · Mueve Tu Vida",
+  "short_name": "Angel Fit",
+  "description": "Gimnasio de clases grupales en Jardines de Santa Clara, Ecatepec: Spinning, Zumba, Jumping, Baile Fitness, Yoga y Funcional.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0B0D0C",
+  "theme_color": "#0B0D0C",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
