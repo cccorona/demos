@@ -1,7 +1,7 @@
 {
   "name": "Avilas Studio Salon & Spa",
   "short_name": "Avilas Studio",
-  "description": "Salón de belleza, cabina facial & spa y barbería en Real Granada, Tecámac. Agenda o cotiza por WhatsApp.",
+  "description": "Salón de belleza, spa facial y barbería. Valoración facial sin costo de 15 min, tarjeta de regalo personalizada y citas por WhatsApp.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#FFFFFF",
