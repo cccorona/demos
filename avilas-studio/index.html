@@ -5,23 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="robots" content="noindex, nofollow">
   <title>Avilas Studio Salon &amp; Spa · Real Granada, Tecámac</title>
-  <meta name="description" content="Avilas Studio Salon &amp; Spa en Av. Paseo Granada #23, Real Granada, Tecámac. Facial &amp; spa, cabello, uñas, maquillaje y barbería. Valoración facial sin costo de 15 min y tarjeta de regalo. Agenda por WhatsApp.">
-  <meta name="theme-color" content="#0E0C0B">
+  <meta name="description" content="Avilas Studio Salon &amp; Spa en Av. Paseo Granada #23, Real Granada, Tecámac. Facial &amp; spa, cabello, uñas, maquillaje y barbería. Valoración facial sin costo (15 min) y tarjeta de regalo. Agenda por WhatsApp.">
+  <meta name="theme-color" content="#FAF6F0">
   <link rel="canonical" href="https://cccorona.github.io/demos/avilas-studio/">
 
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
   <meta property="og:site_name" content="Avilas Studio Salon &amp; Spa">
   <meta property="og:title" content="Avilas Studio Salon &amp; Spa · Real Granada, Tecámac">
-  <meta property="og:description" content="Facial &amp; spa, cabello, uñas, maquillaje y barbería en Paseo Granada #23, Real Granada, Tecámac. Agenda tu cita por WhatsApp.">
+  <meta property="og:description" content="Facial &amp; spa, cabello, uñas, maquillaje y barbería en Av. Paseo Granada #23, Real Granada, Tecámac. Valoración facial sin costo y tarjeta de regalo.">
   <meta property="og:url" content="https://cccorona.github.io/demos/avilas-studio/">
   <meta property="og:image" content="https://cccorona.github.io/demos/avilas-studio/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Avilas Studio Salon &amp; Spa">
+  <meta property="og:image:alt" content="Avilas Studio Salon &amp; Spa en Real Granada, Tecámac">
+
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Avilas Studio Salon &amp; Spa · Real Granada, Tecámac">
-  <meta name="twitter:description" content="Facial &amp; spa, cabello, uñas, maquillaje y barbería en Real Granada, Tecámac.">
+  <meta name="twitter:description" content="Facial &amp; spa, cabello, uñas, maquillaje y barbería en Paseo Granada #23, Real Granada, Tecámac.">
   <meta name="twitter:image" content="https://cccorona.github.io/demos/avilas-studio/og-image.jpg">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -29,6 +30,7 @@
   <link rel="manifest" href="site.webmanifest">
 
   <link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/cormorant-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/jakarta.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/img/hero-cabello.webp" as="image" type="image/webp">
   <link rel="stylesheet" href="styles.css">
@@ -38,7 +40,7 @@
     "@context": "https://schema.org",
     "@type": "BeautySalon",
     "name": "Avilas Studio Salon & Spa",
-    "alternateName": "Avilas Studio",
+    "alternateName": "AVILAS SALON & SPA · Studio · By Jaqui",
     "image": "https://cccorona.github.io/demos/avilas-studio/og-image.jpg",
     "logo": "https://cccorona.github.io/demos/avilas-studio/assets/img/logo.png",
     "url": "https://cccorona.github.io/demos/avilas-studio/",
@@ -51,14 +53,22 @@
       "postalCode": "55743",
       "addressCountry": "MX"
     },
-    "geo": { "@type": "GeoCoordinates", "latitude": 19.7418009, "longitude": -98.9650685 },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 19.7418009,
+      "longitude": -98.9650685
+    },
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
       "opens": "10:00",
       "closes": "20:00"
     }],
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "31" },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "31"
+    },
     "sameAs": [
       "https://www.facebook.com/AvilasStudioSalonSpa",
       "https://www.instagram.com/avilasstudiosalon/",
@@ -73,379 +83,496 @@
   <header class="site-header" id="top">
     <div class="wrap header-inner">
       <a class="brand" href="#top" aria-label="Avilas Studio Salon &amp; Spa, inicio">
-        <img src="assets/img/logo-256.png" alt="" width="48" height="48" class="brand-logo">
-        <span class="brand-text">
-          <span class="brand-name">Avilas</span>
-          <span class="brand-sub">Salon &amp; Spa · Studio</span>
+        <img src="assets/img/logo-256.png" alt="Logo Avilas Studio Salon &amp; Spa" width="44" height="44" class="brand-logo">
+        <span class="brand-copy">
+          <span class="brand-name">AVILAS</span>
+          <span class="brand-sub">Salon &amp; Spa · By Jaqui</span>
         </span>
       </a>
-      <nav class="nav-desktop" aria-label="Principal">
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#valoracion">Valoración facial</a>
         <a href="#servicios">Servicios</a>
-        <a href="#valoracion">Valoración</a>
-        <a href="#regalo">Tarjeta de regalo</a>
-        <a href="#galeria">Galería</a>
+        <a href="#tarjeta-regalo">Tarjeta de regalo</a>
         <a href="#resenas">Reseñas</a>
         <a href="#ubicacion">Ubicación</a>
       </nav>
+
       <div class="header-actions">
-        <a class="btn btn-gold btn-header-wa" href="https://wa.me/525518334705?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Avilas%20Studio." target="_blank" rel="noopener">
-          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
-          <span class="wa-label">WhatsApp</span>
-          <span class="sr-only wa-sr">Escribir por WhatsApp</span>
+        <a class="btn-header-wa" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Paseo%20Granada%20%2323." target="_blank" rel="noopener noreferrer" aria-label="Agendar cita por WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 20.5 11.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.4 8.7c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.3 4.6 2.6 1 3.1.8 3.7.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-1.8-.9c-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9Z" fill="currentColor"/></svg>
+          <span class="btn-header-wa-label">Agendar</span>
         </a>
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
-          <span></span><span></span><span></span>
+          <span class="menu-lines" aria-hidden="true"><span></span><span></span></span>
         </button>
       </div>
     </div>
-    <div class="menu-movil" id="menu-movil" hidden>
-      <nav class="wrap" aria-label="Menú móvil">
+
+    <nav class="menu-movil" id="menu-movil" hidden aria-label="Menú móvil">
+      <div class="wrap menu-movil-inner">
+        <a href="#valoracion">Valoración facial sin costo</a>
         <a href="#servicios">Servicios</a>
-        <a href="#valoracion">Valoración facial</a>
-        <a href="#regalo">Tarjeta de regalo</a>
-        <a href="#galeria">Galería</a>
+        <a href="#tarjeta-regalo">Tarjeta de regalo</a>
+        <a href="#estudio">El estudio</a>
         <a href="#resenas">Reseñas</a>
         <a href="#ubicacion">Ubicación y horario</a>
-        <a class="btn btn-gold" href="https://wa.me/525518334705?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Avilas%20Studio." target="_blank" rel="noopener">Agendar por WhatsApp</a>
-      </nav>
-    </div>
+        <a class="btn btn-primary menu-wa-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer">Agendar por WhatsApp</a>
+      </div>
+    </nav>
   </header>
 
   <main id="contenido">
-    <!-- HERO -->
+    <!-- HERO EDITORIAL BOUTIQUE -->
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span>Salon &amp; Spa · Real Granada, Tecámac</p>
-          <h1 id="hero-title">Un espacio para<br><em>relajarte, consentirte</em><br>y sentirte en confianza</h1>
-          <p class="hero-lead">Facial &amp; spa, cabello, uñas, maquillaje y barbería en Av. Paseo Granada #23. Agenda tu cita directo por WhatsApp.</p>
+          <p class="eyebrow">Real Granada · Tecámac</p>
+          <h1 id="hero-title">Tu pausa de <em>spa, cabello</em> y cuidado personal</h1>
+          <p class="hero-lead">En Av. Paseo Granada #23 te atendemos con calma y trato cercano: faciales en cabina, cabello, uñas, maquillaje y barbería en un solo estudio.</p>
+
           <div class="hero-ctas">
-            <a class="btn btn-gold btn-lg" href="https://wa.me/525518334705?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Avilas%20Studio." target="_blank" rel="noopener">
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+            <a class="btn btn-primary" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20quiero%20agendar%20una%20cita%20en%20Paseo%20Granada%20%2323." target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 20.5 11.8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.4 8.7c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.3 4.6 2.6 1 3.1.8 3.7.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-1.8-.9c-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9Z" fill="currentColor"/></svg>
               <span>Agendar por WhatsApp</span>
             </a>
-            <a class="btn btn-ghost btn-lg" href="#servicios"><span>Ver servicios</span></a>
+            <a class="hero-link" href="#valoracion">Valoración facial sin costo →</a>
           </div>
-          <ul class="hero-trust" aria-label="Reputación">
-            <li><span class="stars" aria-hidden="true">★★★★★</span><strong>5.0</strong> en Google · 31 reseñas</li>
-            <li><span class="dot" aria-hidden="true"></span>100% recomendado en Facebook</li>
-          </ul>
+
+          <div class="hero-meta" aria-label="Reputación y firma">
+            <span class="hero-rating"><strong>5.0 ★</strong> en Google · 31 reseñas</span>
+            <span class="hero-dot" aria-hidden="true">·</span>
+            <span class="hero-sig">By Jaqui</span>
+          </div>
         </div>
-        <div class="hero-visual">
-          <figure class="hero-frame">
-            <img src="assets/img/hero-cabello.webp" alt="Cabello largo, oscuro y brillante con corte en capas, trabajo de Avilas Studio" width="1000" height="1333" fetchpriority="high">
+
+        <div class="hero-media">
+          <figure class="hero-arch">
+            <img src="assets/img/hero-cabello.webp" alt="Acabado de cabello con movimiento y brillo en Avilas Studio Salon &amp; Spa" width="1000" height="1333" fetchpriority="high" decoding="async">
           </figure>
-          <div class="hero-badge">
-            <img src="assets/img/logo-256.png" alt="Logotipo de Avilas Salon &amp; Spa, Studio, By Jaqui" width="92" height="92">
-          </div>
-          <p class="hero-caption"><span>By Jaqui</span> · Paseo Granada #23</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- TIRA DE CATEGORÍAS -->
-    <div class="marquee" aria-hidden="true">
-      <div class="wrap marquee-inner">
-        <span>Facial &amp; Spa</span><i>✦</i><span>Cabello</span><i>✦</i><span>Uñas</span><i>✦</i><span>Maquillaje</span><i>✦</i><span>Barbería</span><i>✦</i><span>Tarjeta de regalo</span>
-      </div>
-    </div>
-
-    <!-- SERVICIOS -->
-    <section class="section servicios" id="servicios" aria-labelledby="servicios-title">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-line"></span>Nuestros servicios</p>
-          <h2 id="servicios-title">Todo para tu belleza,<br><em>en un solo lugar</em></h2>
-          <p class="section-lead">Elige una categoría y agenda el servicio que quieras por WhatsApp.</p>
-        </div>
-
-        <div class="filters" role="tablist" aria-label="Categorías de servicios">
-          <button class="filter" role="tab" type="button" data-filter="todos" aria-selected="false">Todos</button>
-          <button class="filter" role="tab" type="button" data-filter="facial" aria-selected="true">Facial &amp; Spa</button>
-          <button class="filter" role="tab" type="button" data-filter="cabello" aria-selected="false">Cabello</button>
-          <button class="filter" role="tab" type="button" data-filter="unas" aria-selected="false">Uñas &amp; Maquillaje</button>
-          <button class="filter" role="tab" type="button" data-filter="barberia" aria-selected="false">Barbería</button>
-        </div>
-
-        <div class="svc-grid" id="svc-grid">
-          <!-- Facial & Spa -->
-          <article class="svc" data-cat="facial">
-            <span class="svc-num">01</span>
-            <div class="svc-body"><p class="svc-cat">Facial &amp; Spa</p><h3>Hidrofacial</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20un%20Hidrofacial%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Agendar Hidrofacial por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="facial">
-            <span class="svc-num">02</span>
-            <div class="svc-body"><p class="svc-cat">Facial &amp; Spa</p><h3>Limpieza Facial Profunda</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20una%20Limpieza%20Facial%20Profunda%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Agendar Limpieza Facial Profunda por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="facial">
-            <span class="svc-num">03</span>
-            <div class="svc-body"><p class="svc-cat">Facial &amp; Spa</p><h3>Limpieza de Espalda</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20una%20Limpieza%20de%20Espalda%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Agendar Limpieza de Espalda por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="facial">
-            <span class="svc-num">04</span>
-            <div class="svc-body"><p class="svc-cat">Facial &amp; Spa</p><h3>Masaje Relajante</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20un%20Masaje%20Relajante%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Agendar Masaje Relajante por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc svc-feature" data-cat="facial">
-            <span class="svc-num">05</span>
-            <div class="svc-body"><p class="svc-cat">Facial &amp; Spa · Sin costo</p><h3>Valoración Facial <span class="nowrap">(15 min)</span></h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n%20facial%20sin%20costo%20de%2015%20min%20en%20Avilas%20Studio%2C%20Paseo%20Granada%20%2323." target="_blank" rel="noopener" aria-label="Agendar Valoración Facial sin costo por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="facial">
-            <span class="svc-num">06</span>
-            <div class="svc-body"><p class="svc-cat">Facial &amp; Spa</p><h3>Depilación y Cejas con Hilo</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20Depilaci%C3%B3n%20o%20Cejas%20con%20Hilo%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Agendar Depilación y Cejas con Hilo por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-
-          <!-- Cabello -->
-          <article class="svc" data-cat="cabello" hidden>
-            <span class="svc-num">07</span>
-            <div class="svc-body"><p class="svc-cat">Cabello</p><h3>Corte de Cabello <span class="nowrap">(Dama y Niños)</span></h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20un%20Corte%20de%20Cabello%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Agendar Corte de Cabello por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="cabello" hidden>
-            <span class="svc-num">08</span>
-            <div class="svc-body"><p class="svc-cat">Cabello</p><h3>Balayage &amp; Babylights</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Balayage%20y%20Babylights%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Preguntar por Balayage y Babylights por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="cabello" hidden>
-            <span class="svc-num">09</span>
-            <div class="svc-body"><p class="svc-cat">Cabello</p><h3>Keratina Marroquí</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20Keratina%20Marroqu%C3%AD%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Preguntar por Keratina Marroquí por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="cabello" hidden>
-            <span class="svc-num">10</span>
-            <div class="svc-body"><p class="svc-cat">Cabello</p><h3>Botox Capilar &amp; Nanoplastia</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Botox%20Capilar%20y%20Nanoplastia%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Preguntar por Botox Capilar y Nanoplastia por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="cabello" hidden>
-            <span class="svc-num">11</span>
-            <div class="svc-body"><p class="svc-cat">Cabello</p><h3>Coloración &amp; Tratamientos Capilares</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Coloraci%C3%B3n%20y%20Tratamientos%20Capilares%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Preguntar por Coloración y Tratamientos Capilares por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="cabello" hidden>
-            <span class="svc-num">12</span>
-            <div class="svc-body"><p class="svc-cat">Cabello</p><h3>Extensiones &amp; Peinados para Eventos</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Extensiones%20y%20Peinados%20para%20Eventos%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Preguntar por Extensiones y Peinados para Eventos por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-
-          <!-- Uñas & Maquillaje -->
-          <article class="svc" data-cat="unas" hidden>
-            <span class="svc-num">13</span>
-            <div class="svc-body"><p class="svc-cat">Uñas &amp; Maquillaje</p><h3>Manicura &amp; Pedicura</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20Manicura%20o%20Pedicura%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Agendar Manicura y Pedicura por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-          <article class="svc" data-cat="unas" hidden>
-            <span class="svc-num">14</span>
-            <div class="svc-body"><p class="svc-cat">Uñas &amp; Maquillaje</p><h3>Maquillaje Social y de Novia</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Maquillaje%20Social%20o%20de%20Novia%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Preguntar por Maquillaje Social y de Novia por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-
-          <!-- Barbería -->
-          <article class="svc" data-cat="barberia" hidden>
-            <span class="svc-num">15</span>
-            <div class="svc-body"><p class="svc-cat">Barbería</p><h3>Corte y arreglo de barbería</h3></div>
-            <a class="svc-link" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20un%20corte%20de%20barber%C3%ADa%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Agendar corte de barbería por WhatsApp"><span>Agendar</span><span aria-hidden="true">→</span></a>
-          </article>
-        </div>
-        <p class="svc-note">¿Tienes duda sobre algún servicio? Escríbenos y con gusto te orientamos.</p>
-      </div>
-    </section>
-
-    <!-- VALORACIÓN FACIAL -->
-    <section class="valoracion" id="valoracion" aria-labelledby="valoracion-title">
-      <div class="wrap valoracion-grid">
-        <div class="valoracion-media">
-          <figure class="arch">
-            <img src="assets/img/spa-cabina.webp" alt="Cabina de spa de Avilas Studio con camilla preparada para tratamientos faciales y masajes" width="900" height="1599" loading="lazy">
+          <figure class="hero-inset" aria-hidden="true">
+            <img src="assets/img/spa-cabina.webp" alt="" width="900" height="1599" decoding="async">
           </figure>
-          <div class="valoracion-stamp" aria-hidden="true">
-            <span class="stamp-top">Sin costo</span>
-            <span class="stamp-big">15</span>
-            <span class="stamp-bottom">minutos</span>
-          </div>
-        </div>
-        <div class="valoracion-copy">
-          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span>Especial para tu piel</p>
-          <h2 id="valoracion-title">Valoración facial<br><em>sin costo</em></h2>
-          <p class="valoracion-lead">Regálate 15 minutos para conocer lo que tu piel necesita. Agenda tu valoración facial sin costo en Paseo Granada #23 y déjate orientar por nuestro equipo.</p>
-          <ul class="valoracion-list">
-            <li><span aria-hidden="true">✦</span> 15 minutos dedicados a tu piel</li>
-            <li><span aria-hidden="true">✦</span> Sin costo</li>
-            <li><span aria-hidden="true">✦</span> En nuestra cabina de spa en Real Granada</li>
-          </ul>
-          <a class="btn btn-dark btn-lg" href="https://wa.me/525518334705?text=Hola%2C%20quiero%20agendar%20mi%20valoraci%C3%B3n%20facial%20sin%20costo%20de%2015%20min%20en%20Avilas%20Studio%2C%20Paseo%20Granada%20%2323." target="_blank" rel="noopener">
-            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
-            <span>Agendar mi valoración por WhatsApp</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- TARJETA DE REGALO -->
-    <section class="section regalo" id="regalo" aria-labelledby="regalo-title">
-      <div class="wrap">
-        <div class="regalo-card">
-          <div class="regalo-media">
-            <img src="assets/img/tarjeta-regalo.webp" alt="Tarjeta de regalo de Avilas Studio Salon &amp; Spa sobre fondo navideño" width="760" height="450" loading="lazy">
-          </div>
-          <div class="regalo-copy">
-            <p class="eyebrow"><span class="eyebrow-line"></span>Tarjeta de regalo</p>
-            <h2 id="regalo-title">El regalo<br><em>perfecto existe</em></h2>
-            <p>Una tarjeta de regalo es el detalle perfecto para sorprender, consentirte y recordarle a alguien lo especial que es para ti.</p>
-            <a class="btn btn-gold btn-lg" href="https://wa.me/525518334705?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20una%20tarjeta%20de%20regalo%20de%20Avilas%20Studio." target="_blank" rel="noopener">
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
-              <span>Pedir tarjeta de regalo</span>
-            </a>
+          <div class="hero-caption">
+            <span class="hero-caption-top">Av. Paseo Granada #23</span>
+            <span class="hero-caption-sub">Lunes a Sábado · 10:00 AM – 8:00 PM</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- GALERÍA -->
-    <section class="section galeria" id="galeria" aria-labelledby="galeria-title">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow"><span class="eyebrow-line"></span>Nuestro espacio y trabajo</p>
-          <h2 id="galeria-title">Galería <em>Avilas</em></h2>
+    <!-- BANDA EDITORIAL DE DATOS REALES -->
+    <section class="proof-band" aria-label="Datos destacados del estudio">
+      <div class="wrap proof-grid">
+        <div class="proof-item">
+          <span class="proof-num">5.0 ★</span>
+          <span class="proof-label">31 reseñas en Google Maps</span>
         </div>
-        <div class="galeria-grid">
-          <button class="gal-item gal-a" type="button" data-full="assets/img/hero-cabello.webp" data-alt="Cabello largo, oscuro y brillante con corte en capas">
-            <img src="assets/img/hero-cabello.webp" alt="Cabello largo, oscuro y brillante con corte en capas" width="1000" height="1333" loading="lazy">
-            <span class="gal-cap">Cabello</span>
-          </button>
-          <button class="gal-item gal-b" type="button" data-full="assets/img/spa-cabina.webp" data-alt="Cabina de spa con camilla">
-            <img src="assets/img/spa-cabina.webp" alt="Cabina de spa con camilla" width="900" height="1599" loading="lazy">
-            <span class="gal-cap">Cabina de spa</span>
-          </button>
-          <button class="gal-item gal-c" type="button" data-full="assets/img/salon-espejo.webp" data-alt="Estación de trabajo del salón con espejo de marco dorado y sillón negro">
-            <img src="assets/img/salon-espejo.webp" alt="Estación de trabajo del salón con espejo de marco dorado y sillón negro" width="660" height="1020" loading="lazy">
-            <span class="gal-cap">El salón</span>
-          </button>
-          <button class="gal-item gal-d" type="button" data-full="assets/img/tarjeta-regalo.webp" data-alt="Tarjeta de regalo de Avilas Studio">
-            <img src="assets/img/tarjeta-regalo.webp" alt="Tarjeta de regalo de Avilas Studio" width="760" height="450" loading="lazy">
-            <span class="gal-cap">Tarjeta de regalo</span>
-          </button>
+        <div class="proof-item">
+          <span class="proof-num">100%</span>
+          <span class="proof-label">Recomendado en Facebook</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-num">15 min</span>
+          <span class="proof-label">Valoración facial sin costo</span>
         </div>
       </div>
     </section>
 
-    <!-- RESEÑAS -->
-    <section class="resenas" id="resenas" aria-labelledby="resenas-title">
-      <div class="wrap">
-        <div class="section-head center">
-          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span>Lo que dicen nuestras clientas</p>
-          <h2 id="resenas-title">Experiencias <em>reales</em></h2>
-          <div class="rating-pill">
-            <span class="stars" aria-hidden="true">★★★★★</span>
-            <span><strong>5.0</strong> en Google · 31 reseñas</span>
-            <span class="sep" aria-hidden="true">·</span>
-            <span>100% recomendado en Facebook</span>
-          </div>
-        </div>
-        <div class="resenas-grid">
-          <figure class="resena">
-            <span class="quote" aria-hidden="true">“</span>
-            <div class="stars" aria-label="5 estrellas">★★★★★</div>
-            <blockquote>Mi experiencia en Spa Avilas fue excelente. Desde el primer momento recibí una atención increíble, muy amable, profesional y atenta a cada detalle.</blockquote>
-            <figcaption><span class="avatar" aria-hidden="true">Y</span><span><strong>Yahaira Velasco Solis</strong><small>Reseña en Google</small></span></figcaption>
-          </figure>
-          <figure class="resena">
-            <span class="quote" aria-hidden="true">“</span>
-            <div class="stars" aria-label="5 estrellas">★★★★★</div>
-            <blockquote>Me encantó mi corte de cabello tal cual lo pedí… 10/10 muy amables, trato ameno. Desde ahora mi salón FAV.</blockquote>
-            <figcaption><span class="avatar" aria-hidden="true">A</span><span><strong>Andrea López</strong><small>Reseña en Google</small></span></figcaption>
-          </figure>
-          <figure class="resena">
-            <span class="quote" aria-hidden="true">“</span>
-            <div class="stars" aria-label="Recomendación en Facebook">★★★★★</div>
-            <blockquote>Personitas que atienden con calidez y calidad.</blockquote>
-            <figcaption><span class="avatar" aria-hidden="true">E</span><span><strong>Edith Ruiz</strong><small>Recomendación en Facebook</small></span></figcaption>
+    <!-- GANCHO #1: VALORACIÓN FACIAL SIN COSTO -->
+    <section class="section section-blush" id="valoracion" aria-labelledby="valoracion-title">
+      <div class="wrap split-editorial">
+        <div class="split-photo">
+          <figure class="editorial-frame">
+            <img src="assets/img/spa-cabina.webp" alt="Cabina de spa y faciales en Avilas Studio Salon &amp; Spa" width="900" height="1599" loading="lazy" decoding="async">
           </figure>
         </div>
-        <div class="resenas-cta">
-          <a class="btn btn-dark" href="https://g.page/r/CUp-gZioko76EBM/review" target="_blank" rel="noopener"><span>Ver reseñas en Google Maps</span></a>
-        </div>
-      </div>
-    </section>
 
-    <!-- UBICACIÓN -->
-    <section class="section ubicacion" id="ubicacion" aria-labelledby="ubicacion-title">
-      <div class="wrap ubicacion-grid">
-        <div class="ubicacion-copy">
-          <p class="eyebrow"><span class="eyebrow-line"></span>Visítanos</p>
-          <h2 id="ubicacion-title">Te esperamos en<br><em>Real Granada</em></h2>
-          <dl class="info-list">
-            <div class="info-row">
-              <dt><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Dirección</dt>
-              <dd>Av. Paseo Granada #23, Fraccionamiento Real Granada, Manzana 038, C.P. 55743, Tecámac, Edo. Méx.</dd>
+        <div class="split-body">
+          <p class="eyebrow">Antes de tu primer facial</p>
+          <h2 id="valoracion-title">Valoración facial <em>sin costo</em> de 15 minutos</h2>
+          <p class="body-copy">Si no sabes si te conviene un hidrofacial o una limpieza profunda, ven a cabina antes de decidir. Revisamos cómo está tu piel hoy y te decimos qué tratamiento le cae mejor, sin compromiso.</p>
+
+          <dl class="detail-list">
+            <div class="detail-row">
+              <dt>Duración</dt>
+              <dd>15 minutos en cabina privada</dd>
             </div>
-            <div class="info-row">
-              <dt><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.6 3.5 2.1-.8 1.2L11 13V6h2v6.6z"/></svg> Horario</dt>
-              <dd>Lunes a Sábado · 10:00 AM a 8:00 PM<br><small>Consulta disponibilidad en domingo por WhatsApp.</small></dd>
+            <div class="detail-row">
+              <dt>Costo</dt>
+              <dd>Sin costo, solo aparta tu horario</dd>
             </div>
-            <div class="info-row">
-              <dt><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg> Teléfono</dt>
-              <dd><a href="tel:+525518334705">55 1833 4705</a></dd>
+            <div class="detail-row">
+              <dt>Qué te llevas</dt>
+              <dd>Diagnóstico claro y recomendación real para tu piel</dd>
             </div>
           </dl>
-          <div class="ubicacion-ctas">
-            <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=19.7418009%2C-98.9650685" target="_blank" rel="noopener"><span>Cómo llegar</span></a>
-            <a class="btn btn-ghost" href="https://wa.me/525518334705?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Avilas%20Studio." target="_blank" rel="noopener"><span>Agendar por WhatsApp</span></a>
-          </div>
-        </div>
-        <div class="map-card">
-          <iframe title="Mapa de Avilas Studio en Av. Paseo Granada #23, Real Granada, Tecámac" src="https://maps.google.com/maps?q=19.7418009,-98.9650685&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          <div class="map-label">
-            <img src="assets/img/logo-256.png" alt="" width="40" height="40">
-            <span><strong>Avilas Studio Salon &amp; Spa</strong><small>Av. Paseo Granada #23, Real Granada</small></span>
+
+          <div class="section-actions">
+            <a class="btn btn-primary" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20gustar%C3%ADa%20agendar%20mi%20valoraci%C3%B3n%20facial%20sin%20costo%20de%2015%20minutos." target="_blank" rel="noopener noreferrer">Apartar mi valoración sin costo</a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- CTA FINAL -->
-    <section class="cierre" aria-labelledby="cierre-title">
-      <div class="wrap cierre-inner">
-        <img src="assets/img/logo-256.png" alt="" width="110" height="110" class="cierre-logo" loading="lazy">
-        <p class="script" aria-hidden="true">By Jaqui</p>
-        <h2 id="cierre-title">Tu momento de <em>consentirte</em> empieza aquí</h2>
-        <a class="btn btn-gold btn-lg" href="https://wa.me/525518334705?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Avilas%20Studio." target="_blank" rel="noopener"><span>Agenda tu cita por WhatsApp</span></a>
+    <!-- SERVICIOS EN 4 LÍNEAS (SCROLL ÁGIL MOBILE-FIRST) -->
+    <section class="section section-ivory" id="servicios" aria-labelledby="servicios-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Nuestros servicios</p>
+          <h2 id="servicios-title">Cuatro áreas pensadas para <em>atenderte de pies a cabeza</em></h2>
+          <p class="section-sub">Elige una categoría para ver los servicios o toca «Todos». Escríbenos por WhatsApp para disponibilidad y cotización según tu cabello o piel.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar servicios por categoría">
+          <button class="filter is-active" type="button" role="tab" aria-selected="true" data-filter="facial">Facial &amp; Spa</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="cabello">Cabello</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="unas">Uñas &amp; Maquillaje</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="barberia">Barbería</button>
+          <button class="filter filter-all" type="button" role="tab" aria-selected="false" data-filter="todos">Todos</button>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <!-- FACIAL & SPA -->
+          <article class="svc-card" data-cat="facial">
+            <div class="svc-top">
+              <span class="svc-num">01</span>
+              <span class="svc-cat">Facial &amp; Spa</span>
+            </div>
+            <h3>Hidrofacial</h3>
+            <p>Limpieza con hidratación profunda para dejar la piel fresca, limpia y con mejor textura desde la primera sesión.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20interesa%20informaci%C3%B3n%20y%20disponibilidad%20para%20Hidrofacial." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="facial">
+            <div class="svc-top">
+              <span class="svc-num">02</span>
+              <span class="svc-cat">Facial &amp; Spa</span>
+            </div>
+            <h3>Limpieza facial profunda</h3>
+            <p>Retiro de impurezas, vapor y mascarilla acorde a tu tipo de piel en un ambiente tranquilo.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20interesa%20agendar%20una%20Limpieza%20facial%20profunda." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="facial">
+            <div class="svc-top">
+              <span class="svc-num">03</span>
+              <span class="svc-cat">Facial &amp; Spa</span>
+            </div>
+            <h3>Limpieza de espalda</h3>
+            <p>Exfoliación y limpieza en cabina para cuidar la piel de la espalda, ideal si buscas aliviar poros tapados o resequedad.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20interesa%20informaci%C3%B3n%20sobre%20la%20Limpieza%20de%20espalda." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="facial">
+            <div class="svc-top">
+              <span class="svc-num">04</span>
+              <span class="svc-cat">Facial &amp; Spa</span>
+            </div>
+            <h3>Masaje relajante</h3>
+            <p>Un respiro completo en cabina para soltar tensión acumulada en cuello, hombros y espalda.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20gustar%C3%ADa%20agendar%20un%20Masaje%20relajante." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <!-- CABELLO -->
+          <article class="svc-card" data-cat="cabello" hidden>
+            <div class="svc-top">
+              <span class="svc-num">05</span>
+              <span class="svc-cat">Cabello</span>
+            </div>
+            <h3>Corte de cabello y peinado</h3>
+            <p>Escuchamos exactamente cómo quieres tu largo, capas o fleco para que salgas feliz con el acabado.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20quiero%20agendar%20Corte%20de%20cabello%20y%20peinado." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="cabello" hidden>
+            <div class="svc-top">
+              <span class="svc-num">06</span>
+              <span class="svc-cat">Cabello</span>
+            </div>
+            <h3>Color, balayage y babylights</h3>
+            <p>Iluminación, retoque de raíz o cambio de tono cuidando la salud y el brillo de tu cabello.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20gustar%C3%ADa%20cotizar%20Color%20%2F%20Balayage%20%2F%20Babylights." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="cabello" hidden>
+            <div class="svc-top">
+              <span class="svc-num">07</span>
+              <span class="svc-cat">Cabello</span>
+            </div>
+            <h3>Keratina marroquí y tratamientos</h3>
+            <p>Control de frizz, suavidad y nutrición profunda para devolverle manejo y brillo a tu melena.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20interesa%20informaci%C3%B3n%20sobre%20Keratina%20marroqu%C3%AD%20y%20tratamientos%20capilares." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="cabello" hidden>
+            <div class="svc-top">
+              <span class="svc-num">08</span>
+              <span class="svc-cat">Cabello</span>
+            </div>
+            <h3>Corte para niños</h3>
+            <p>Atención paciente y amable para los más peques de la casa en un entorno cómodo y familiar.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20quiero%20agendar%20un%20Corte%20para%20ni%C3%B1o." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <!-- UÑAS & MAQUILLAJE -->
+          <article class="svc-card" data-cat="unas" hidden>
+            <div class="svc-top">
+              <span class="svc-num">09</span>
+              <span class="svc-cat">Uñas &amp; Maquillaje</span>
+            </div>
+            <h3>Manicura y pedicura</h3>
+            <p>Cuidado limpio de manos y pies con acabados prolijos para el día a día o una ocasión especial.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20quiero%20agendar%20Manicura%20y%2Fo%20Pedicura." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="unas" hidden>
+            <div class="svc-top">
+              <span class="svc-num">10</span>
+              <span class="svc-cat">Uñas &amp; Maquillaje</span>
+            </div>
+            <h3>Diseño y depilación de cejas con hilo</h3>
+            <p>Perfilado preciso con hilo para enmarcar tu mirada respetando la forma natural de tu ceja.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20quiero%20agendar%20Dise%C3%B1o%20y%20depilaci%C3%B3n%20de%20cejas%20con%20hilo." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="unas" hidden>
+            <div class="svc-top">
+              <span class="svc-num">11</span>
+              <span class="svc-cat">Uñas &amp; Maquillaje</span>
+            </div>
+            <h3>Maquillaje social y de novia</h3>
+            <p>Maquillaje duradero adaptado a tus facciones, horario del evento y estilo personal.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20quiero%20consultar%20disponibilidad%20para%20Maquillaje%20social%20o%20de%20novia." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="unas" hidden>
+            <div class="svc-top">
+              <span class="svc-num">12</span>
+              <span class="svc-cat">Uñas &amp; Maquillaje</span>
+            </div>
+            <h3>Peinados para eventos</h3>
+            <p>Ondas, recogidos y peinados con buena fijación para fiestas, graduaciones y bodas.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20interesa%20agendar%20un%20Peinado%20para%20evento." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <!-- BARBERÍA -->
+          <article class="svc-card" data-cat="barberia" hidden>
+            <div class="svc-top">
+              <span class="svc-num">13</span>
+              <span class="svc-cat">Barbería</span>
+            </div>
+            <h3>Corte de caballero y barba</h3>
+            <p>Corte clásico o moderno, perfilado de barba y terminados limpios con atención puntual.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20quiero%20agendar%20Corte%20de%20caballero%20%2F%20Barber%C3%ADa." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+
+          <article class="svc-card" data-cat="barberia" hidden>
+            <div class="svc-top">
+              <span class="svc-num">14</span>
+              <span class="svc-cat">Barbería</span>
+            </div>
+            <h3>Facial para hombre</h3>
+            <p>Limpieza pensada para piel masculina: retira impurezas, refresca e hidrata sin complicaciones.</p>
+            <a class="svc-cta" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20interesa%20agendar%20un%20Facial%20para%20hombre." target="_blank" rel="noopener noreferrer">Consultar por WhatsApp →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GANCHO #2: TARJETA DE REGALO (CONTRASTE OSCURO EDITORIAL CÁLIDO) -->
+    <section class="section section-espresso" id="tarjeta-regalo" aria-labelledby="regalo-title">
+      <div class="wrap gift-grid">
+        <div class="gift-copy">
+          <p class="eyebrow eyebrow-gold">El regalo perfecto existe</p>
+          <h2 id="regalo-title">Tarjeta de regalo <em>Avilas Studio</em></h2>
+          <p class="gift-lead">Cuando quieres dar algo que sí se disfruta: un masaje relajante, un hidrofacial, un cambio de look o el servicio que esa persona prefiera elegir.</p>
+          <ul class="gift-points">
+            <li>La personalizamos con el nombre de quien la recibe</li>
+            <li>Puedes regalar un servicio específico o elegir el monto</li>
+            <li>Entrega directa en Av. Paseo Granada #23</li>
+          </ul>
+          <div class="gift-actions">
+            <a class="btn btn-gold" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n%20sobre%20la%20Tarjeta%20de%20Regalo." target="_blank" rel="noopener noreferrer">Pedir tarjeta de regalo por WhatsApp</a>
+            <span class="gift-sig" aria-hidden="true">By Jaqui</span>
+          </div>
+        </div>
+
+        <div class="gift-media">
+          <figure class="gift-card-frame">
+            <img src="assets/img/tarjeta-regalo.webp" alt="Tarjeta de regalo física de Avilas Studio Salon &amp; Spa en Paseo Granada #23" width="760" height="450" loading="lazy" decoding="async">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOOKBOOK / EL ESTUDIO -->
+    <section class="section section-stone" id="estudio" aria-labelledby="estudio-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Conoce el espacio</p>
+          <h2 id="estudio-title">Un estudio limpio, cálido y <em>atendido con detalle</em></h2>
+          <p class="section-sub">Fotos reales de nuestro salón, cabina de spa y acabados en Real Granada. Toca cualquier imagen para verla en grande.</p>
+        </div>
+
+        <div class="lookbook-grid">
+          <button class="gal-item gal-tall" type="button" data-full="assets/img/salon-espejo.webp" data-caption="Estación de salón y barbería en Avilas Studio">
+            <img src="assets/img/salon-espejo.webp" alt="Estación de salón con espejo de madera y sillón en Avilas Studio" width="660" height="1020" loading="lazy" decoding="async">
+            <span class="gal-cap">Salón &amp; Barbería</span>
+          </button>
+
+          <button class="gal-item" type="button" data-full="assets/img/spa-cabina.webp" data-caption="Cabina privada para faciales y masaje relajante">
+            <img src="assets/img/spa-cabina.webp" alt="Cabina de spa con camilla preparada en Avilas Studio" width="900" height="1599" loading="lazy" decoding="async">
+            <span class="gal-cap">Cabina de Spa</span>
+          </button>
+
+          <button class="gal-item" type="button" data-full="assets/img/cabello-ondas.webp" data-caption="Peinado con ondas y brillo natural realizado en el estudio">
+            <img src="assets/img/cabello-ondas.webp" alt="Acabado de cabello con ondas oscuras y brillo en Avilas Studio" width="900" height="1200" loading="lazy" decoding="async">
+            <span class="gal-cap">Ondas &amp; Peinado</span>
+          </button>
+
+          <button class="gal-item" type="button" data-full="assets/img/hero-cabello.webp" data-caption="Corte en capas y estilizado en Paseo Granada #23">
+            <img src="assets/img/hero-cabello.webp" alt="Cabello con capas y brillo recién estilizado en Avilas Studio" width="1000" height="1333" loading="lazy" decoding="async">
+            <span class="gal-cap">Corte &amp; Acabado</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEÑAS REALES (SOLO LAS 3 RESEÑAS VERIFICADAS CON NOMBRE) -->
+    <section class="section section-ivory" id="resenas" aria-labelledby="resenas-title">
+      <div class="wrap">
+        <div class="reviews-header">
+          <div>
+            <p class="eyebrow">Lo que dicen nuestras clientas</p>
+            <h2 id="resenas-title">5.0 ★ en Google y <em>100% recomendado</em> en Facebook</h2>
+          </div>
+          <div class="reviews-score" aria-label="Calificación 5.0 de 5 con 31 reseñas en Google">
+            <span class="score-big">5.0</span>
+            <span class="score-meta">
+              <span class="score-stars" aria-hidden="true">★★★★★</span>
+              <span>31 reseñas en Google</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <figure class="review-card">
+            <blockquote>
+              <p>«Mi experiencia en Spa Avilas fue excelente. Desde el primer momento recibí una atención increíble, muy amable, profesional y atenta a cada detalle, lo que hizo que me sintiera cómoda y en confianza durante todo el tratamiento.»</p>
+            </blockquote>
+            <figcaption>
+              <strong>Yahaira Velasco Solis</strong>
+              <span>Reseña en Google</span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card">
+            <blockquote>
+              <p>«Me encantó mi corte de cabello tal cual lo pedí. 10/10, muy amables, trato ameno. Desde ahora mi salón favorito.»</p>
+            </blockquote>
+            <figcaption>
+              <strong>Andrea López</strong>
+              <span>Reseña en Google</span>
+            </figcaption>
+          </figure>
+
+          <figure class="review-card">
+            <blockquote>
+              <p>«Personitas que atienden con calidez y calidad.»</p>
+            </blockquote>
+            <figcaption>
+              <strong>Edith Ruiz</strong>
+              <span>Recomendación en Facebook</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="reviews-cta">
+          <a class="btn btn-outline" href="https://g.page/r/CUp-gZioko76EBM/review" target="_blank" rel="noopener noreferrer">Dejar una reseña en Google</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN, HORARIO Y CONTACTO -->
+    <section class="section section-sand" id="ubicacion" aria-labelledby="ubicacion-title">
+      <div class="wrap visit-grid">
+        <div class="visit-info">
+          <p class="eyebrow">Cómo llegar y horarios</p>
+          <h2 id="ubicacion-title">Te esperamos en <em>Real Granada</em>, Tecámac</h2>
+
+          <div class="visit-blocks">
+            <div class="visit-block">
+              <h3>Dirección</h3>
+              <p>Av. Paseo Granada #23, Fraccionamiento Real Granada, Manzana 038, C.P. 55743, Tecámac, Edo. Méx.</p>
+            </div>
+
+            <div class="visit-block">
+              <h3>Horario</h3>
+              <p><strong>Lunes a Sábado:</strong> 10:00 AM – 8:00 PM</p>
+              <p class="visit-note">¿Necesitas horario en domingo? Escríbenos por WhatsApp para consultar disponibilidad.</p>
+            </div>
+
+            <div class="visit-block">
+              <h3>WhatsApp y teléfono</h3>
+              <p><a class="tel-link" href="tel:+525518334705">+52 55 1833 4705</a></p>
+            </div>
+          </div>
+
+          <div class="visit-actions">
+            <a class="btn btn-primary" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=19.7418009,-98.9650685" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+          </div>
+        </div>
+
+        <aside class="visit-card" aria-label="Ficha rápida de ubicación">
+          <div class="visit-card-inner">
+            <img src="assets/img/logo.png" alt="AVILAS SALON &amp; SPA · Studio · By Jaqui" width="120" height="120" class="visit-logo" loading="lazy" decoding="async">
+            <p class="visit-card-title">AVILAS SALON &amp; SPA</p>
+            <p class="visit-card-sub">Studio · By Jaqui</p>
+            <p class="visit-coords">Av. Paseo Granada #23 · Real Granada<br>Tecámac, Edo. Méx. · C.P. 55743</p>
+            <p class="visit-pin">19.7418009, -98.9650685 · Plus Code P2RM+PX</p>
+            <a class="visit-map-link" href="https://www.google.com/maps/search/?api=1&query=19.7418009,-98.9650685" target="_blank" rel="noopener noreferrer">Ver ruta en Google Maps →</a>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
+    <div class="wrap footer-grid">
       <div class="footer-brand">
-        <img src="assets/img/logo-256.png" alt="Logotipo de Avilas Salon &amp; Spa" width="64" height="64" loading="lazy">
+        <img src="assets/img/logo-256.png" alt="Logo Avilas Studio Salon &amp; Spa" width="52" height="52" loading="lazy" decoding="async">
         <div>
-          <strong>Avilas Studio Salon &amp; Spa</strong>
-          <small>Av. Paseo Granada #23, Real Granada, Tecámac, Edo. Méx.</small>
+          <p class="footer-name">AVILAS SALON &amp; SPA</p>
+          <p class="footer-sub">Studio · By Jaqui · Real Granada, Tecámac</p>
         </div>
       </div>
-      <nav class="social" aria-label="Redes sociales">
-        <a href="https://www.facebook.com/AvilasStudioSalonSpa" target="_blank" rel="noopener" aria-label="Facebook de Avilas Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.3c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.4H7.4V14h2.8v8h3.3z"/></svg></a>
-        <a href="https://www.instagram.com/avilasstudiosalon/" target="_blank" rel="noopener" aria-label="Instagram de Avilas Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm0 2A3.8 3.8 0 0 0 4 7.8v8.4A3.8 3.8 0 0 0 7.8 20h8.4a3.8 3.8 0 0 0 3.8-3.8V7.8A3.8 3.8 0 0 0 16.2 4H7.8zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.4a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg></a>
-        <a href="https://www.tiktok.com/@avilasstudiosalon" target="_blank" rel="noopener" aria-label="TikTok de Avilas Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.2v13.2a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.4a5.8 5.8 0 1 0 5 5.8V8.6a6.6 6.6 0 0 0 3.9 1.3V6.7a3.9 3.9 0 0 1-3.9-3.9V2z"/></svg></a>
-        <a href="https://wa.me/525518334705" target="_blank" rel="noopener" aria-label="WhatsApp de Avilas Studio"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg></a>
-      </nav>
+
+      <div class="footer-social" aria-label="Redes sociales">
+        <a href="https://www.facebook.com/AvilasStudioSalonSpa" target="_blank" rel="noopener noreferrer">Facebook</a>
+        <a href="https://www.instagram.com/avilasstudiosalon/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/@avilasstudiosalon" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
     </div>
     <div class="wrap footer-bottom">
-      <small>© <span id="year">2026</span> Avilas Studio Salon &amp; Spa · Tecámac, Edo. Méx.</small>
+      <p>Av. Paseo Granada #23, Fraccionamiento Real Granada, Manzana 038, C.P. 55743, Tecámac, Edo. Méx.</p>
+      <p>Tel. / WhatsApp: <a href="tel:+525518334705">+52 55 1833 4705</a></p>
     </div>
   </footer>
 
-  <a class="fab-wa" href="https://wa.me/525518334705?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Avilas%20Studio." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp a Avilas Studio">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.8-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28z"/></svg>
+  <!-- BOTÓN FLOTANTE COMPACTO DE WHATSAPP EN MÓVIL -->
+  <a class="wa-float" href="https://wa.me/525518334705?text=Hola%20Avilas%20Studio%2C%20quiero%20agendar%20una%20cita." target="_blank" rel="noopener noreferrer" aria-label="Agendar cita por WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.5 7.5L3.5 20.5l1.3-4.3A8.5 8.5 0 1 1 20.5 11.8Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M9.4 8.7c-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.3 3.2c.2.2 2.2 3.4 5.3 4.6 2.6 1 3.1.8 3.7.8.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4l-1.8-.9c-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9Z" fill="currentColor"/></svg>
   </a>
 
-  <dialog class="lightbox" id="lightbox" aria-label="Vista ampliada de la galería">
-    <button class="lb-close" type="button" aria-label="Cerrar">×</button>
-    <img id="lb-img" src="assets/img/hero-cabello.webp" alt="">
+  <!-- LIGHTBOX NATIVO PARA GALERÍA -->
+  <dialog class="lightbox" id="lightbox" aria-label="Vista ampliada de fotografía">
+    <div class="lb-inner">
+      <button class="lb-close" type="button" aria-label="Cerrar imagen">✕</button>
+      <img id="lb-img" src="assets/img/hero-cabello.webp" alt="">
+      <p id="lb-cap" class="lb-cap"></p>
+    </div>
   </dialog>
 
   <script src="app.js" defer></script>
