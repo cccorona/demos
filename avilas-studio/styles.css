@@ -845,7 +845,7 @@ h2 {
   width: 100%;
 }
 
-/* 6. AGENDA EN UN TOQUE */
+/* 6. APARTA TU CITA */
 .booking-section {
   padding-block: 56px;
   background: var(--ink);
@@ -929,45 +929,55 @@ h2 {
   flex-shrink: 0;
 }
 
-.booking-fallback {
+.booking-contact {
   margin-top: 22px;
-  padding-top: 18px;
-  border-top: 1px solid var(--line-dark);
-}
-
-.wa-feedback {
-  margin: 0 0 12px;
-  font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.82);
-}
-
-.fallback-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  align-items: center;
+  gap: 4px 18px;
 }
 
-.btn-mini {
+.booking-phone {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: rgba(210, 173, 86, 0.7);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+
+.booking-phone:hover {
+  text-decoration-color: var(--gold-on-dark);
+}
+
+.booking-copy {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 44px;
-  padding: 10px 16px;
+  min-width: 64px;
+  padding: 8px 14px;
   border-radius: var(--radius-sm);
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   background: transparent;
-  color: #ffffff;
+  color: rgba(255, 255, 255, 0.86);
   font-family: var(--font-body);
-  font-size: 0.88rem;
+  font-size: 0.84rem;
   font-weight: 600;
-  text-decoration: none;
   cursor: pointer;
   white-space: normal;
   max-width: 100%;
 }
 
-.btn-mini:hover {
-  background: rgba(255, 255, 255, 0.12);
+.booking-copy:hover {
+  border-color: var(--gold-on-dark);
+  color: #ffffff;
 }
 
 /* 7. FOOTER */
