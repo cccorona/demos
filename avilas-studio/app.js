@@ -30,24 +30,7 @@
     });
   }
 
-  // 2. Feedback visual y accesible al tocar opciones de Agenda en un toque
-  const feedbackEl = document.getElementById("wa-feedback");
-  const quickRows = document.querySelectorAll(".quick-row");
-  quickRows.forEach((row) => {
-    row.addEventListener("click", () => {
-      quickRows.forEach((r) => r.classList.remove("is-selected"));
-      row.classList.add("is-selected");
-      const label = row.getAttribute("data-wa-label") || "tu mensaje";
-      if (feedbackEl) {
-        feedbackEl.innerHTML =
-          'Abriendo WhatsApp para <strong>' +
-          label +
-          '</strong>… Si no se abre, escríbenos al <strong>+52 55 1833 4705</strong>.';
-      }
-    });
-  });
-
-  // 3. Copiar teléfono como respaldo
+  // 2. Copiar el número de teléfono
   const copyBtn = document.getElementById("copy-phone-btn");
   if (copyBtn) {
     copyBtn.addEventListener("click", async () => {
@@ -55,15 +38,13 @@
       try {
         if (navigator.clipboard && navigator.clipboard.writeText) {
           await navigator.clipboard.writeText(phone);
-          copyBtn.textContent = "Número copiado";
+          copyBtn.textContent = "Copiado";
           setTimeout(() => {
-            copyBtn.textContent = "Copiar número";
+            copyBtn.textContent = "Copiar";
           }, 2200);
         }
       } catch {
-        if (feedbackEl) {
-          feedbackEl.innerHTML = "Número de WhatsApp y teléfono: <strong>+52 55 1833 4705</strong>";
-        }
+        // Sin acceso al portapapeles: el número sigue visible junto al botón.
       }
     });
   }
