@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="es-MX" data-theme="noche">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Gran Paraíso · Salón &amp; Jardín de Eventos en Tecámac</title>
+  <meta name="description" content="Salón con vista a la alberca, día y noche. Frente al jardín, para bodas, XV años y celebraciones de 150 a 250 invitados en Tecámac, Estado de México." />
+  <meta name="theme-color" content="#0C0A09" id="meta-theme-color" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="./assets/01_hero_noche.jpg" />
+  <link rel="preload" as="image" href="./assets/02_jardin_alberca.jpg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+  <!-- Ambient atmospheric canvas -->
+  <div class="atmosphere-layer" aria-hidden="true"></div>
+
+  <!-- 3.0 Barra de navegación superior -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="brand" aria-label="Gran Paraíso, inicio">
+        <span class="brand-name">Gran Paraíso</span>
+        <span class="brand-sub">Salón &amp; Jardín · Tecámac</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#espacios" data-nav="espacios">Espacios</a>
+        <a href="#tu-evento" data-nav="tu-evento">Tu evento</a>
+        <a href="#galeria" data-nav="galeria">Galería</a>
+        <a href="#opiniones" data-nav="opiniones">Opiniones</a>
+        <a href="#ubicacion" data-nav="ubicacion">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cotizar" class="btn-header btn-header-mobile">Cotizar</a>
+        <a href="#cotizar" class="btn-header btn-header-desktop">Cotizar mi fecha</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- 3.1 Hero interactivo Día / Noche -->
+    <section class="hero" id="inicio" aria-label="Presentación de Gran Paraíso">
+      <div class="hero-layout">
+        <!-- Plano fotográfico limpio y respirando (arriba en móvil, derecha 56% en desktop) -->
+        <div class="hero-media-column">
+          <div class="hero-frame" id="hero-swipe-zone">
+            <img
+              id="hero-img-noche"
+              class="hero-img is-active"
+              src="./assets/01_hero_noche.jpg"
+              alt="Salón de Gran Paraíso iluminado de noche, con jardín y alberca"
+              width="1200"
+              height="800"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <img
+              id="hero-img-dia"
+              class="hero-img"
+              src="./assets/02_jardin_alberca.jpg"
+              alt="Jardín con alberca y chapoteadero de día frente a la fachada con ventanales de Gran Paraíso"
+              width="1200"
+              height="800"
+              decoding="async"
+            />
+            <div class="hero-caption-pill" aria-live="polite">
+              <span class="caption-dot" aria-hidden="true"></span>
+              <span id="hero-caption-text">De noche: salón iluminado y alberca como escenario.</span>
+            </div>
+          </div>
+
+          <!-- Selector Día / Noche con píldora deslizante tipo spring -->
+          <div class="atmosphere-dock">
+            <div class="theme-switcher" role="group" aria-label="Cambiar ambiente entre Día y Noche">
+              <span class="theme-pill-indicator" id="theme-pill-indicator" aria-hidden="true"></span>
+              <button
+                type="button"
+                class="theme-btn"
+                id="btn-theme-dia"
+                data-set-theme="dia"
+                aria-pressed="false"
+              >
+                <svg class="theme-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="10" cy="10" r="3.6" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M10 2.2V4M10 16V17.8M2.2 10H4M16 10H17.8M4.5 4.5L5.8 5.8M14.2 14.2L15.5 15.5M15.5 4.5L14.2 5.8M5.8 14.2L4.5 15.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+                <span>Día</span>
+              </button>
+              <button
+                type="button"
+                class="theme-btn is-selected"
+                id="btn-theme-noche"
+                data-set-theme="noche"
+                aria-pressed="true"
+              >
+                <svg class="theme-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M16.2 12.6A6.8 6.8 0 0 1 7.4 3.8a7.2 7.2 0 1 0 8.8 8.8Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                <span>Noche</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Escenario editorial del Hero (debajo en móvil sin tapar la foto, izquierda 44% en desktop) -->
+        <div class="hero-copy-column">
+          <p class="eyebrow">Salón &amp; Jardín de Eventos · Tecámac</p>
+          <h1 class="hero-title">Salón con vista a la alberca, <em>día y noche</em></h1>
+          <p class="hero-subtitle">
+            Frente al jardín, para bodas, XV años y celebraciones de 150 a 250 invitados. Ceremonia, banquete y fiesta en un mismo lugar.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#cotizar" class="btn-primary btn-hero-cta">
+              <span>Cotizar mi fecha</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L10.8 5.3M15.5 10L10.8 14.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <ul class="hero-facts" aria-label="Datos clave del recinto">
+            <li>150 a 250 invitados</li>
+            <li>Ceremonia, banquete y fiesta</li>
+            <li>Alberca con agua caliente</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.2 Espacios: composición editorial asimétrica (cero tarjetas cuadradas iguales) -->
+    <section class="section section-spaces" id="espacios" aria-labelledby="spaces-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">01</span>
+          <div class="section-head-copy">
+            <h2 id="spaces-heading">Tres espacios, una sola celebración</h2>
+            <p class="section-intro">Ceremonia, comida y fiesta sin mover a tus invitados de un lugar a otro.</p>
+          </div>
+        </div>
+
+        <!-- Espacio 1: Full-bleed panorámico con bloque editorial superpuesto -->
+        <article class="space-feature space-feature--panoramic reveal">
+          <figure class="space-media space-media--wide">
+            <button
+              type="button"
+              class="photo-trigger"
+              data-lightbox-src="./assets/03_salon_panoramico.jpg"
+              data-lightbox-caption="Salón panorámico con vista a la alberca"
+              data-lightbox-alt="Interior del salón con mesas montadas y ventanales hacia la alberca"
+              aria-label="Ampliar foto: Salón panorámico con vista a la alberca"
+            >
+              <img
+                src="./assets/03_salon_panoramico.jpg"
+                alt="Interior del salón con mesas montadas y ventanales hacia la alberca"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
+                class="parallax-img"
+              />
+            </button>
+          </figure>
+          <div class="space-editorial space-editorial--overlap">
+            <span class="space-tag">Salón con ventanales</span>
+            <h3>Salón panorámico con vista a la alberca</h3>
+            <p>Un interior amplio con ventanales hacia la alberca y el jardín. De día entra la luz natural; de noche, la iluminación cálida acompaña la fiesta.</p>
+          </div>
+        </article>
+
+        <!-- Espacios 2 y 3: Díptico asimétrico con arco escultórico en Ceremonia -->
+        <div class="spaces-diptych">
+          <article class="space-feature space-feature--garden reveal">
+            <figure class="space-media space-media--chamfer">
+              <button
+                type="button"
+                class="photo-trigger"
+                data-lightbox-src="./assets/02_jardin_alberca.jpg"
+                data-lightbox-caption="Jardín, alberca y chapoteadero con agua caliente"
+                data-lightbox-alt="Jardín con alberca, chapoteadero y camastros frente a la fachada"
+                aria-label="Ampliar foto: Jardín, alberca y chapoteadero con agua caliente"
+              >
+                <img
+                  src="./assets/02_jardin_alberca.jpg"
+                  alt="Jardín con alberca, chapoteadero y camastros frente a la fachada"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="parallax-img"
+                />
+              </button>
+            </figure>
+            <div class="space-editorial">
+              <span class="space-tag">Jardín y alberca</span>
+              <h3>Jardín, alberca y chapoteadero con agua caliente</h3>
+              <p>Áreas verdes, alberca y chapoteadero con agua caliente, y área de juegos infantiles dentro del recinto. Hay paquetes con o sin alberca.</p>
+            </div>
+          </article>
+
+          <article class="space-feature space-feature--ceremony reveal">
+            <figure class="space-media space-media--arch">
+              <button
+                type="button"
+                class="photo-trigger"
+                data-lightbox-src="./assets/06_ceremonia_jardin.jpg"
+                data-lightbox-caption="Ceremonia en el jardín o en la capilla"
+                data-lightbox-alt="Montaje de ceremonia en el jardín con mesa decorada y sillas en fila"
+                aria-label="Ampliar foto: Ceremonia en el jardín o en la capilla"
+              >
+                <img
+                  src="./assets/06_ceremonia_jardin.jpg"
+                  alt="Montaje de ceremonia en el jardín con mesa decorada y sillas en fila"
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                  class="parallax-img"
+                />
+              </button>
+            </figure>
+            <div class="space-editorial">
+              <span class="space-tag">Ceremonia</span>
+              <h3>Ceremonia en el jardín o en la capilla</h3>
+              <p>La ceremonia se hace dentro del recinto, en el jardín o en la capilla, y la recepción sigue en el mismo lugar.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-bridge reveal">
+          <a href="#cotizar" class="editorial-link">
+            <span>¿Quieres verlo en persona? Cotiza tu fecha o agenda un recorrido</span>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4.5 10H15.5M15.5 10L10.8 5.3M15.5 10L10.8 14.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.3 Tu evento (pestañas con indicador fluido) -->
+    <section class="section section-events" id="tu-evento" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">02</span>
+          <div class="section-head-copy">
+            <h2 id="events-heading">Elige tu tipo de evento</h2>
+            <p class="section-intro">Cada celebración usa los espacios de forma distinta. Revisa lo que aplica a la tuya.</p>
+          </div>
+        </div>
+
+        <div class="tabs-shell reveal">
+          <div class="event-tabs" role="tablist" aria-label="Tipos de evento" id="event-tablist">
+            <span class="tab-active-bar" id="tab-active-bar" aria-hidden="true"></span>
+            <button
+              type="button"
+              role="tab"
+              id="tab-bodas"
+              aria-selected="true"
+              aria-controls="panel-bodas"
+              class="event-tab is-active"
+              data-event-tab="bodas"
+            >
+              Bodas
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-xv"
+              aria-selected="false"
+              aria-controls="panel-xv"
+              tabindex="-1"
+              class="event-tab"
+              data-event-tab="xv"
+            >
+              XV años y graduaciones
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-familiares"
+              aria-selected="false"
+              aria-controls="panel-familiares"
+              tabindex="-1"
+              class="event-tab"
+              data-event-tab="familiares"
+            >
+              Eventos familiares
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel Bodas -->
+        <div
+          role="tabpanel"
+          id="panel-bodas"
+          aria-labelledby="tab-bodas"
+          class="event-panel is-active"
+          data-event-panel="bodas"
+        >
+          <div class="event-panel-media">
+            <img
+              src="./assets/04_montaje_banquete.jpg"
+              alt="Montaje de banquete con flores altas, cristalería y servicio de meseros en Gran Paraíso"
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="event-panel-body">
+            <h3>Boda todo incluido, de la ceremonia a la fiesta</h3>
+            <ul class="editorial-list">
+              <li>Ceremonia en la capilla o en el jardín, y recepción en el mismo recinto.</li>
+              <li>Banquete de 3 tiempos o buffet preparado en cocina propia.</li>
+              <li>Meseros y hostess, y centros de mesa con flores naturales.</li>
+              <li>DJ y maestro de ceremonias para la fiesta.</li>
+              <li>Salón con ventanales hacia la alberca, que de noche cambia de ambiente.</li>
+            </ul>
+            <div class="tariffs-note">
+              <p class="tariffs-title">Paquetes y tarifas vigentes 2026–2027</p>
+              <p>Te los compartimos al cotizar, según tu fecha y número de invitados.</p>
+              <p>Condiciones sobre bebidas, pastel y proveedores: confírmalas con nosotros al cotizar tu fecha.</p>
+            </div>
+            <button type="button" class="btn-primary event-cta" data-preselect-event="Boda">
+              <span>Cotizar mi boda</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L10.8 5.3M15.5 10L10.8 14.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel XV años y graduaciones -->
+        <div
+          role="tabpanel"
+          id="panel-xv"
+          aria-labelledby="tab-xv"
+          class="event-panel"
+          data-event-panel="xv"
+          hidden
+        >
+          <div class="event-panel-media">
+            <img
+              src="./assets/05_mesa_jardin_noche.jpg"
+              alt="Mesa de madera con sillas en el jardín y la alberca iluminada de noche al fondo"
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="event-panel-body">
+            <h3>XV años y graduaciones con pista, jardín y alberca para las fotos</h3>
+            <ul class="editorial-list">
+              <li>Salón con pista de baile.</li>
+              <li>DJ, maestro de ceremonias y batucada.</li>
+              <li>Mesa de dulces.</li>
+              <li>Eventos temáticos a elegir.</li>
+              <li>Escenarios para fotos en el jardín, junto a la alberca y en el salón.</li>
+            </ul>
+            <div class="tariffs-note">
+              <p class="tariffs-title">Paquetes y tarifas vigentes 2026–2027</p>
+              <p>Te los compartimos al cotizar, según tu fecha y número de invitados.</p>
+              <p>Duración de la fiesta: la confirmamos contigo al cotizar.</p>
+            </div>
+            <button type="button" class="btn-primary event-cta" data-preselect-event="XV años / Graduación">
+              <span>Cotizar XV años o graduación</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L10.8 5.3M15.5 10L10.8 14.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel Eventos familiares -->
+        <div
+          role="tabpanel"
+          id="panel-familiares"
+          aria-labelledby="tab-familiares"
+          class="event-panel"
+          data-event-panel="familiares"
+          hidden
+        >
+          <div class="event-panel-media">
+            <img
+              src="./assets/02_jardin_alberca.jpg"
+              alt="Jardín con alberca, chapoteadero y camastros frente a la fachada"
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="event-panel-body">
+            <h3>Bautizos, comuniones y cumpleaños de día en el jardín</h3>
+            <ul class="editorial-list">
+              <li>Jardín con áreas verdes para convivir.</li>
+              <li>Alberca y chapoteadero con agua caliente.</li>
+              <li>Área de juegos infantiles.</li>
+              <li>Paquetes con o sin alberca.</li>
+              <li>Banquete preparado en cocina propia.</li>
+            </ul>
+            <div class="tariffs-note">
+              <p class="tariffs-title">Paquetes y tarifas vigentes 2026–2027</p>
+              <p>Te los compartimos al cotizar, según tu fecha y número de invitados.</p>
+              <p>¿Son menos de 150 invitados? Pregúntanos cómo ajustar tu evento.</p>
+            </div>
+            <button type="button" class="btn-primary event-cta" data-preselect-event="Evento familiar de día">
+              <span>Cotizar evento familiar</span>
+              <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L10.8 5.3M15.5 10L10.8 14.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.4 Galería "Así se ve Gran Paraíso" (recorrido horizontal magnético + controles) -->
+    <section class="section section-gallery" id="galeria" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="gallery-header reveal">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">03</span>
+            <div class="section-head-copy">
+              <h2 id="gallery-heading">Así se ve Gran Paraíso</h2>
+              <p class="section-intro">Fotos reales del recinto, de día y de noche.</p>
+            </div>
+          </div>
+
+          <div class="gallery-controls">
+            <span class="gallery-counter" id="gallery-counter" aria-live="polite">1 / 6</span>
+            <div class="gallery-buttons">
+              <button type="button" class="btn-circle" id="gallery-prev" aria-label="Foto anterior" disabled>
+                <span class="sr-only">Anterior</span>
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <button type="button" class="btn-circle" id="gallery-next" aria-label="Foto siguiente">
+                <span class="sr-only">Siguiente</span>
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-rail-wrap">
+        <div class="gallery-rail" id="gallery-rail" tabindex="0" aria-label="Galería de fotos de Gran Paraíso">
+          <figure class="gallery-slide" data-slide-index="0">
+            <button type="button" class="photo-trigger" data-lightbox-src="./assets/01_hero_noche.jpg" data-lightbox-caption="El salón iluminado de noche" data-lightbox-alt="Salón de Gran Paraíso iluminado de noche, con jardín y alberca">
+              <img src="./assets/01_hero_noche.jpg" alt="Salón de Gran Paraíso iluminado de noche, con jardín y alberca" width="1200" height="800" loading="lazy" decoding="async" />
+            </button>
+            <figcaption>El salón iluminado de noche</figcaption>
+          </figure>
+
+          <figure class="gallery-slide" data-slide-index="1">
+            <button type="button" class="photo-trigger" data-lightbox-src="./assets/02_jardin_alberca.jpg" data-lightbox-caption="Jardín y alberca de día" data-lightbox-alt="Jardín con alberca y chapoteadero de día frente a la fachada con ventanales de Gran Paraíso">
+              <img src="./assets/02_jardin_alberca.jpg" alt="Jardín con alberca y chapoteadero de día frente a la fachada con ventanales de Gran Paraíso" width="1200" height="800" loading="lazy" decoding="async" />
+            </button>
+            <figcaption>Jardín y alberca de día</figcaption>
+          </figure>
+
+          <figure class="gallery-slide" data-slide-index="2">
+            <button type="button" class="photo-trigger" data-lightbox-src="./assets/03_salon_panoramico.jpg" data-lightbox-caption="Salón panorámico con vista a la alberca" data-lightbox-alt="Interior del salón con mesas montadas y ventanales hacia la alberca">
+              <img src="./assets/03_salon_panoramico.jpg" alt="Interior del salón con mesas montadas y ventanales hacia la alberca" width="1200" height="800" loading="lazy" decoding="async" />
+            </button>
+            <figcaption>Salón panorámico con vista a la alberca</figcaption>
+          </figure>
+
+          <figure class="gallery-slide" data-slide-index="3">
+            <button type="button" class="photo-trigger" data-lightbox-src="./assets/06_ceremonia_jardin.jpg" data-lightbox-caption="Ceremonia en el jardín" data-lightbox-alt="Montaje de ceremonia en el jardín con mesa decorada y sillas en fila">
+              <img src="./assets/06_ceremonia_jardin.jpg" alt="Montaje de ceremonia en el jardín con mesa decorada y sillas en fila" width="1200" height="800" loading="lazy" decoding="async" />
+            </button>
+            <figcaption>Ceremonia en el jardín</figcaption>
+          </figure>
+
+          <figure class="gallery-slide" data-slide-index="4">
+            <button type="button" class="photo-trigger" data-lightbox-src="./assets/04_montaje_banquete.jpg" data-lightbox-caption="Montaje de banquete" data-lightbox-alt="Montaje de banquete con mesas, centros florales altos y servicio de meseros">
+              <img src="./assets/04_montaje_banquete.jpg" alt="Montaje de banquete con mesas, centros florales altos y servicio de meseros" width="1200" height="800" loading="lazy" decoding="async" />
+            </button>
+            <figcaption>Montaje de banquete</figcaption>
+          </figure>
+
+          <figure class="gallery-slide" data-slide-index="5">
+            <button type="button" class="photo-trigger" data-lightbox-src="./assets/05_mesa_jardin_noche.jpg" data-lightbox-caption="Mesa en el jardín con la alberca iluminada" data-lightbox-alt="Mesa de madera con sillas en el jardín y la alberca iluminada de noche al fondo">
+              <img src="./assets/05_mesa_jardin_noche.jpg" alt="Mesa de madera con sillas en el jardín y la alberca iluminada de noche al fondo" width="1200" height="800" loading="lazy" decoding="async" />
+            </button>
+            <figcaption>Mesa en el jardín con la alberca iluminada</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="container gallery-mobile-nav">
+        <button type="button" class="btn-ghost-sm" id="gallery-prev-text" disabled>Anterior</button>
+        <span class="gallery-counter-sm" id="gallery-counter-sm">1 / 6</span>
+        <button type="button" class="btn-ghost-sm" id="gallery-next-text">Siguiente</button>
+      </div>
+    </section>
+
+    <!-- 3.5 Opiniones (prueba social real y sobria) -->
+    <section class="section section-reviews" id="opiniones" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="review-stage reveal">
+          <div class="review-copy">
+            <p class="eyebrow" id="reviews-heading">Lo que cuentan quienes celebraron aquí</p>
+            <blockquote class="review-quote">
+              “Como fue en la noche, el salón se adaptó tanto que todo se notaba muy romántico.”
+            </blockquote>
+            <div class="review-attribution">
+              <p class="review-author">Naomi y Osvaldo · Boda en Gran Paraíso</p>
+              <p class="review-source">Opinión publicada en Bodas.com.mx</p>
+            </div>
+            <p class="review-backup">
+              En Facebook, el 100 % de 7 reseñas recomienda Gran Paraíso. · Calificación de 4.5 en Google Maps.
+            </p>
+          </div>
+          <div class="review-accent-media" aria-hidden="true">
+            <img
+              src="./assets/05_mesa_jardin_noche.jpg"
+              alt=""
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.6 Preguntas frecuentes (objeciones) -->
+    <section class="section section-faq" id="preguntas" aria-labelledby="faq-heading">
+      <div class="container container--narrow">
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">04</span>
+          <div class="section-head-copy">
+            <h2 id="faq-heading">Preguntas antes de cotizar</h2>
+          </div>
+        </div>
+
+        <div class="faq-list reveal" id="faq-list">
+          <div class="faq-item is-open">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>¿Cuánto cuesta?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <p>El precio depende de la fecha, el número de invitados y el paquete que elijas. Déjanos tus datos en “Cotiza tu fecha” y te compartimos los paquetes vigentes 2026–2027.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>¿Qué incluye el paquete todo incluido?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="faq-panel-inner">
+                <p>Banquete de 3 tiempos o buffet de cocina propia, meseros y hostess, centros de mesa con flores naturales, DJ y maestro de ceremonias, entre otros servicios. El detalle de cada paquete te lo compartimos al cotizar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>¿Y si llueve o hace frío?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <div class="faq-panel-inner">
+                <p>El salón tiene ventanales hacia el jardín y la alberca, así que el evento puede hacerse bajo techo sin perder la vista. Los detalles para tu fecha los vemos contigo.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>¿Qué pasa si somos menos de 150 invitados?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <div class="faq-panel-inner">
+                <p>Gran Paraíso recibe eventos de 150 a 250 invitados. Si tu grupo es menor, cuéntanos cuántos serán y te explicamos las opciones al cotizar.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>¿Puedo llevar bebidas, pastel o a mi fotógrafo?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <div class="faq-panel-inner">
+                <p>Es de las preguntas más comunes. Confirma con nosotros las condiciones vigentes para bebidas, pastel y proveedores cuando cotices tu fecha.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+                <span>¿Puedo conocer el lugar antes de decidir?</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <div class="faq-panel-inner">
+                <p>Sí. Las visitas son de martes a domingo, de 9:00 a 17:00. Agenda tu recorrido y conoce el salón, el jardín y la alberca.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-footer reveal">
+          <a href="#cotizar" class="btn-outline">Cotizar mi fecha</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.7 Pre-calificador "Cotiza tu fecha" (3 pasos tipo app insignia) -->
+    <section class="section section-qualifier" id="cotizar" aria-labelledby="qualifier-heading">
+      <div class="container">
+        <div class="qualifier-shell reveal">
+          <div class="qualifier-head">
+            <span class="section-index" aria-hidden="true">05</span>
+            <h2 id="qualifier-heading">Cotiza tu fecha</h2>
+            <p class="section-intro">
+              Cuéntanos qué celebras, cuándo y cuántos invitados esperas. Te preparamos el mensaje para que lo envíes en un solo paso.
+            </p>
+          </div>
+
+          <!-- Progreso fluido -->
+          <div class="progress-wrap" aria-live="polite">
+            <div class="progress-meta">
+              <span class="progress-label" id="step-indicator-label">Paso 1 de 3</span>
+              <span class="progress-hint" id="step-indicator-title">Tipo de evento</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1" id="progress-bar">
+              <span class="progress-seg is-active" data-seg="1"></span>
+              <span class="progress-seg" data-seg="2"></span>
+              <span class="progress-seg" data-seg="3"></span>
+            </div>
+          </div>
+
+          <!-- PASO 1 -->
+          <div class="q-step is-active" id="q-step-1" data-step="1">
+            <h3 class="q-step-title" tabindex="-1" id="q-step-1-title">¿Qué vas a celebrar?</h3>
+
+            <div class="event-choice-grid" role="radiogroup" aria-labelledby="q-step-1-title">
+              <button type="button" class="choice-card" role="radio" aria-checked="false" data-event-choice="Boda">
+                <span class="choice-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="9.5" cy="13.5" r="5" stroke="currentColor" stroke-width="1.5"/>
+                    <circle cx="15" cy="11.5" r="5" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                </span>
+                <span class="choice-text">
+                  <strong>Boda</strong>
+                  <span>Ceremonia y recepción en el mismo lugar</span>
+                </span>
+                <span class="choice-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+
+              <button type="button" class="choice-card" role="radio" aria-checked="false" data-event-choice="XV años / Graduación">
+                <span class="choice-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3.5L14.3 9.2L20.5 10L15.8 14L17.2 20.2L12 16.9L6.8 20.2L8.2 14L3.5 10L9.7 9.2L12 3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <span class="choice-text">
+                  <strong>XV años / Graduación</strong>
+                  <span>Fiesta con pista, jardín y alberca</span>
+                </span>
+                <span class="choice-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+
+              <button type="button" class="choice-card" role="radio" aria-checked="false" data-event-choice="Evento familiar de día">
+                <span class="choice-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M12 3.5V5.5M12 18.5V20.5M3.5 12H5.5M18.5 12H20.5M6 6L7.4 7.4M16.6 16.6L18 18M18 6L16.6 7.4M7.4 16.6L6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span class="choice-text">
+                  <strong>Evento familiar de día</strong>
+                  <span>Bautizo, comunión, cumpleaños o revelación</span>
+                </span>
+                <span class="choice-check" aria-hidden="true">
+                  <svg viewBox="0 0 16 16" fill="none"><path d="M3.5 8.5L6.5 11.5L12.5 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+            </div>
+
+            <p class="field-error" id="error-step-1" role="alert" hidden>Elige el tipo de evento para continuar.</p>
+
+            <div class="q-actions">
+              <button type="button" class="btn-primary btn-full" id="btn-step1-next">
+                <span>Continuar</span>
+                <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4.5 10H15.5M15.5 10L10.8 5.3M15.5 10L10.8 14.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PASO 2 -->
+          <div class="q-step" id="q-step-2" data-step="2" hidden>
+            <h3 class="q-step-title" tabindex="-1" id="q-step-2-title">Detalles de tu celebración</h3>
+
+            <!-- Grupo 1: Invitados -->
+            <div class="q-group">
+              <p class="q-label" id="label-guests">¿Cuántos invitados esperas?</p>
+              <div class="pill-options" role="radiogroup" aria-labelledby="label-guests">
+                <button type="button" class="pill-option" role="radio" aria-checked="false" data-guest-choice="Menos de 150">Menos de 150</button>
+                <button type="button" class="pill-option" role="radio" aria-checked="false" data-guest-choice="150 a 200">150 a 200</button>
+                <button type="button" class="pill-option" role="radio" aria-checked="false" data-guest-choice="200 a 250">200 a 250</button>
+              </div>
+              <p class="field-info" id="info-under-150" hidden>
+                Si son menos de 150 invitados, te contamos cómo ajustar tu evento al cotizar.
+              </p>
+              <p class="field-error" id="error-guests" role="alert" hidden>Indica cuántos invitados esperas.</p>
+            </div>
+
+            <!-- Grupo 2: Fecha -->
+            <div class="q-group">
+              <p class="q-label" id="label-date-mode">¿Para cuándo lo planeas?</p>
+              <div class="date-mode-toggle" role="group" aria-labelledby="label-date-mode">
+                <button type="button" class="mode-btn is-active" id="mode-month" data-date-mode="month" aria-pressed="true">
+                  Tengo un mes en mente
+                </button>
+                <button type="button" class="mode-btn" id="mode-exact" data-date-mode="exact" aria-pressed="false">
+                  Tengo una fecha exacta
+                </button>
+              </div>
+
+              <div class="date-input-wrap" id="wrap-month-field">
+                <label for="input-month" class="sub-label">Mes aproximado</label>
+                <div class="month-select-row">
+                  <select id="input-month" class="q-input" aria-describedby="help-month">
+                    <option value="">Selecciona un mes</option>
+                    <option value="01">Enero</option>
+                    <option value="02">Febrero</option>
+                    <option value="03">Marzo</option>
+                    <option value="04">Abril</option>
+                    <option value="05">Mayo</option>
+                    <option value="06">Junio</option>
+                    <option value="07">Julio</option>
+                    <option value="08">Agosto</option>
+                    <option value="09">Septiembre</option>
+                    <option value="10">Octubre</option>
+                    <option value="11">Noviembre</option>
+                    <option value="12">Diciembre</option>
+                  </select>
+                  <select id="input-year" class="q-input" aria-label="Año aproximado">
+                    <option value="2027">2027</option>
+                    <option value="2028">2028</option>
+                    <option value="2026">2026</option>
+                  </select>
+                </div>
+                <span class="field-help" id="help-month">Elige mes y año</span>
+              </div>
+
+              <div class="date-input-wrap" id="wrap-exact-field" hidden>
+                <label for="input-exact-date" class="sub-label">Fecha tentativa</label>
+                <input type="date" id="input-exact-date" class="q-input" aria-describedby="help-exact" />
+                <span class="field-help" id="help-exact">Puedes cambiarla después</span>
+              </div>
+
+              <p class="field-error" id="error-date" role="alert" hidden></p>
+            </div>
+
+            <!-- Grupo 3: Alberca -->
+            <div class="q-group">
+              <p class="q-label" id="label-pool">¿Te interesa el paquete con alberca?</p>
+              <div class="pill-options" role="radiogroup" aria-labelledby="label-pool">
+                <button type="button" class="pill-option" role="radio" aria-checked="false" data-pool-choice="Con alberca">Con alberca</button>
+                <button type="button" class="pill-option" role="radio" aria-checked="false" data-pool-choice="Sin alberca">Sin alberca</button>
+                <button type="button" class="pill-option is-selected" role="radio" aria-checked="true" data-pool-choice="Por definir">Por definir</button>
+              </div>
+            </div>
+
+            <div class="q-actions q-actions--split">
+              <button type="button" class="btn-outline" id="btn-step2-back">Atrás</button>
+              <button type="button" class="btn-primary" id="btn-step2-next">
+                <span>Continuar</span>
+                <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M4.5 10H15.5M15.5 10L10.8 5.3M15.5 10L10.8 14.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- PASO 3 -->
+          <div class="q-step" id="q-step-3" data-step="3" hidden>
+            <h3 class="q-step-title" tabindex="-1" id="q-step-3-title">Tu solicitud está lista</h3>
+            <p class="q-step-desc">Revisa el mensaje antes de enviarlo. Puedes editarlo en WhatsApp.</p>
+
+            <div class="step3-grid">
+              <div class="message-preview-card">
+                <span class="preview-label">Vista previa de tu mensaje</span>
+                <pre class="preview-text" id="message-preview-text"></pre>
+              </div>
+
+              <div class="step3-actions">
+                <button type="button" class="btn-primary btn-full" id="btn-send-wa">
+                  <span>Enviar cotización por WhatsApp</span>
+                </button>
+
+                <button type="button" class="btn-outline btn-full" id="btn-send-visit">
+                  <span>Agendar recorrido presencial</span>
+                </button>
+                <p class="secondary-help">Visitas de martes a domingo, 9:00 a 17:00.</p>
+
+                <!-- Estado limpio de demo sin número conectado -->
+                <div class="demo-handoff" id="demo-handoff-box" hidden aria-live="polite">
+                  <p class="demo-handoff-title">WhatsApp oficial por conectar</p>
+                  <p class="demo-handoff-text">
+                    Mientras tanto, copia tu mensaje. Así llegará tu solicitud cuando conectemos el WhatsApp del salón.
+                  </p>
+                  <button type="button" class="btn-copy" id="btn-copy-message">
+                    <svg class="copy-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <rect x="7" y="7" width="9.5" height="9.5" rx="2" stroke="currentColor" stroke-width="1.5"/>
+                      <path d="M13 7V5.2A1.7 1.7 0 0 0 11.3 3.5H5.2A1.7 1.7 0 0 0 3.5 5.2v6.1A1.7 1.7 0 0 0 5.2 13H7" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                    <span id="btn-copy-label">Copiar mensaje</span>
+                  </button>
+                </div>
+
+                <div class="step3-footer-links">
+                  <button type="button" class="link-btn" id="btn-edit-data">Editar datos</button>
+                </div>
+
+                <p class="trust-microcopy">Sin compromiso. Te respondemos con los paquetes vigentes para tu fecha.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.8 Ubicación, horario de visitas y accesibilidad -->
+    <section class="section section-location" id="ubicacion" aria-labelledby="location-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">06</span>
+          <div class="section-head-copy">
+            <h2 id="location-heading">Ven a conocer Gran Paraíso</h2>
+          </div>
+        </div>
+
+        <div class="location-grid reveal">
+          <div class="location-details">
+            <dl class="location-list">
+              <div class="location-row">
+                <dt>Dirección</dt>
+                <dd>Avenida de las Minas, Ozumbilla, Tecámac, Estado de México, C.P. 55766</dd>
+              </div>
+              <div class="location-row">
+                <dt>Visitas</dt>
+                <dd>Martes a domingo, 9:00 a 17:00 · Lunes cerrado</dd>
+              </div>
+              <div class="location-row">
+                <dt>Accesibilidad</dt>
+                <dd>Acceso para personas con discapacidad.</dd>
+              </div>
+              <div class="location-row">
+                <dt>Estacionamiento</dt>
+                <dd>El recinto cuenta con estacionamiento. Pregunta las condiciones al agendar tu visita.</dd>
+              </div>
+            </dl>
+
+            <p class="location-note">¿Ya tienes fecha en mente? Pregunta por apartarla con anticipación.</p>
+
+            <div class="location-actions">
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=19.6706511,-98.9931629"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                <span>Cómo llegar</span>
+                <svg class="btn-arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M5.5 14.5L14.5 5.5M14.5 5.5H7.5M14.5 5.5V12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <button type="button" class="btn-outline" id="btn-location-visit">
+                Agendar recorrido presencial
+              </button>
+            </div>
+          </div>
+
+          <div class="map-frame" id="map-frame">
+            <iframe
+              id="location-map-iframe"
+              title="Mapa de ubicación de Gran Paraíso"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-99.001%2C19.665%2C-98.985%2C19.676&layer=mapnik&marker=19.6706511%2C-98.9931629"
+            ></iframe>
+            <button type="button" class="map-scroll-guard" id="map-scroll-guard" aria-label="Activar mapa interactivo">
+              <span>Tocar para explorar el mapa</span>
+            </button>
+            <div class="map-fallback" id="map-fallback" hidden>
+              <p>El mapa no cargó. Usa “Cómo llegar” para abrir la ruta en Google Maps.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 3.9 Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <p class="footer-brand">Gran Paraíso</p>
+          <p class="footer-sub">Salón &amp; Jardín de Eventos · Tecámac</p>
+          <p class="footer-address">Avenida de las Minas, Ozumbilla, Tecámac, Estado de México, C.P. 55766</p>
+        </div>
+
+        <div class="footer-col">
+          <p class="footer-meta-label">Visitas</p>
+          <p class="footer-meta-val">Martes a domingo, 9:00 a 17:00</p>
+          <p class="footer-meta-label">Correo</p>
+          <p class="footer-meta-val">
+            <a href="mailto:info.fiestaparaiso@gmail.com">info.fiestaparaiso@gmail.com</a>
+          </p>
+        </div>
+
+        <div class="footer-col footer-links-col">
+          <a href="https://www.facebook.com/GranParaiso.Aq/" target="_blank" rel="noopener noreferrer" class="footer-link">
+            Facebook de Gran Paraíso
+          </a>
+          <a href="#cotizar" class="footer-link footer-link--accent">Cotizar mi fecha</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Gran Paraíso · Tecámac, Estado de México</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 3.10 CTA fijo inferior en mobile (sticky) -->
+  <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
+    <a href="#cotizar" class="btn-primary sticky-primary" tabindex="-1">Cotizar mi fecha</a>
+    <a href="#ubicacion" class="btn-outline sticky-secondary" aria-label="Agendar recorrido presencial" tabindex="-1">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M10 17s5.5-4.3 5.5-8.5A5.5 5.5 0 1 0 4.5 8.5C4.5 12.7 10 17 10 17Z" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="10" cy="8.5" r="2" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <span>Visita</span>
+    </a>
+  </div>
+
+  <!-- Lightbox editorial -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightbox-close">Cerrar</button>
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Modal limpio de recorrido presencial (desde Ubicación sin datos previos) -->
+  <div class="visit-modal" id="visit-modal" role="dialog" aria-modal="true" aria-labelledby="visit-modal-title" hidden>
+    <div class="visit-modal-backdrop" id="visit-modal-backdrop"></div>
+    <div class="visit-modal-card">
+      <div class="visit-modal-head">
+        <h3 id="visit-modal-title">WhatsApp oficial por conectar</h3>
+        <button type="button" class="modal-close-btn" id="visit-modal-close" aria-label="Cerrar">Cerrar</button>
+      </div>
+      <p class="visit-modal-desc">
+        Mientras tanto, copia tu mensaje. Así llegará tu solicitud cuando conectemos el WhatsApp del salón.
+      </p>
+      <pre class="preview-text" id="visit-modal-preview">Hola, Gran Paraíso. Quiero agendar un recorrido para conocer el salón. ¿Qué día y hora tienen disponible? (Martes a domingo, 9:00 a 17:00)</pre>
+      <button type="button" class="btn-copy btn-full" id="btn-copy-visit-modal">
+        <span id="btn-copy-visit-label">Copiar mensaje</span>
+      </button>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
