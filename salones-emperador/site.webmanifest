@@ -1,0 +1,16 @@
+{
+  "name": "Salón Emperador Oficial",
+  "short_name": "Emperador Oficial",
+  "description": "Salón de eventos en Av. 1o. de Mayo #9, Ecatepec: pista LED, luces de escenario y letras iluminadas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0820",
+  "theme_color": "#0B0820",
+  "lang": "es-MX",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
