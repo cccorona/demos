@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Super Pelona Bros</title>
+<meta name="theme-color" content="#090909">
+<meta name="color-scheme" content="dark">
+<meta name="atlas" content="/demos/super-pelona-bros/assets/atlas.28f96135f590.png">
+<style>@view-transition{navigation:auto}*{box-sizing:border-box}
+html,body{margin:0;background:#090909;color:#f3efe6;font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+.player{width:min(100vw - 32px, calc((100vh - 225px) * 16 / 9));min-width:min(320px,100vw - 32px);margin:auto}
+.stage{position:relative;aspect-ratio:16/9;background:#000;border:1px solid #2a2a2a;overflow:hidden}
+.stage canvas{display:block;width:100%;height:100%}
+.bar,.chapters{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px}
+.ctl{background:#141414;color:#f3efe6;border:1px solid #333;padding:5px 9px;font:inherit;cursor:pointer}
+.ctl:hover{border-color:#ff4258}
+.ctl--on{background:#e01e32;border-color:#e01e32}
+.chapters .ctl{font-size:11px;padding:3px 7px}
+.scrub{flex:1;min-width:160px;accent-color:#e01e32}
+.count{color:#9a9791;font-variant-numeric:tabular-nums}
+.lvl{color:#ff4258;font-size:11px;width:26px}
+.hint{margin-top:8px;color:#6f6c67;font-size:11px}
+@media (max-width:700px){.player{width:100%}}</style>
+<script>window.__bw_q=[];document.addEventListener('click',function(e){if(window.__bw_ready)return;var el=e.target&&e.target.closest&&e.target.closest('[data-bw-island]');if(el){if(e.target.closest('a[href]'))return;e.preventDefault();window.__bw_q.push([el,e.target])}},true)</script>
+</head>
+<body>
+<div data-bw-island="nivel" data-bw-src="/demos/super-pelona-bros/assets/nivel.8457e017179c.wasm" data-bw-on="load"><div data-b="1" class="player"><div data-b="2" class="stage"><canvas data-b="3" id="nivel-canvas" aria-label="Animación Super Pelona Bros"></canvas></div><div data-b="4" class="bar"><button data-b="5" type="button" class="ctl ctl--on" aria-label="Reproducir o pausar"><!--b:6-->Pausa</button><button data-b="7" type="button" class="ctl" aria-label="Frame anterior"><!--b:8-->−1</button><button data-b="9" type="button" class="ctl" aria-label="Frame siguiente"><!--b:10-->+1</button><input data-b="11" type="range" class="scrub" min="0" max="5399" step="1" value="0" aria-label="Frame"><span data-b="12" class="count"><!--b:13-->frame 0000 / 5399</span><button data-b="14" type="button" class="ctl" aria-label="Velocidad"><!--b:15-->1×</button><button data-b="16" type="button" class="ctl" aria-label="Sonido"><!--b:17-->Sonido off</button><button data-b="18" type="button" class="ctl" aria-label="Reiniciar"><!--b:19-->↺</button></div><div data-b="20" class="chapters"><span data-b="21" class="lvl"><!--b:22-->1-1</span><button data-b="23" type="button" class="ctl ctl--on" aria-label="Menú"><!--b:24-->Menú</button><button data-b="25" type="button" class="ctl" title="really fast"><!--b:26-->BLOQUES</button><button data-b="27" type="button" class="ctl" title="metaprogramming"><!--b:28-->COSMOS</button><button data-b="29" type="button" class="ctl" title="model checking"><!--b:30-->ESCLUSA</button><button data-b="31" type="button" class="ctl" title="native ui"><!--b:32-->RITMO</button><button data-b="33" type="button" class="ctl" title="property tests"><!--b:34-->BOVEDA</button><button data-b="35" type="button" class="ctl" title="effects"><!--b:36-->RELOJ</button><button data-b="37" type="button" class="ctl" title="incremental compilation"><!--b:38-->GRAFO</button><button data-b="39" type="button" class="ctl" title="refinement types"><!--b:40-->LUNAS</button><button data-b="41" type="button" class="ctl" title="WebAssembly"><!--b:42-->RIO</button><button data-b="43" type="button" class="ctl" title="no lifetime annotations"><!--b:44-->ORBITAS</button><button data-b="45" type="button" class="ctl" title="concurrency"><!--b:46-->CARRERA</button><button data-b="47" type="button" class="ctl" title="zero unsafe"><!--b:48-->CINTA</button><button data-b="49" type="button" class="ctl" title="Requiem"><!--b:50-->TORMENTA</button><button data-b="51" type="button" class="ctl" title="Hemo kawaii"><!--b:52-->ALGODON</button><button data-b="53" type="button" class="ctl" title="final"><!--b:54-->BANDERA</button></div><div data-b="55" class="chapters"><span data-b="56" class="lvl"><!--b:57-->1-2</span><button data-b="58" type="button" class="ctl" title="idol stage"><!--b:59-->APERTURA</button><button data-b="60" type="button" class="ctl" title="meteor shower"><!--b:61-->ESTRELLAS</button><button data-b="62" type="button" class="ctl" title="spiral vortex"><!--b:63-->VORTICE</button><button data-b="64" type="button" class="ctl" title="rupture"><!--b:65-->RUPTURA</button><button data-b="66" type="button" class="ctl" title="eclipse"><!--b:67-->ECLIPSE</button><button data-b="68" type="button" class="ctl" title="final"><!--b:69-->CIERRE</button></div><div data-b="70" class="hint"><!--b:71-->Espacio: play/pausa · ← →: un frame · Shift: 10 frames · mueve el mouse sobre la escena</div></div></div>
+<script type="module" src="/demos/super-pelona-bros/assets/atlas.b7240f1e0b66.js"></script>
+<script type="module" src="/demos/super-pelona-bros/assets/blood-gpu.e623aa192aba.js"></script>
+<script type="module" src="/demos/super-pelona-bros/assets/blood-audio.0e27fc537fcf.js"></script>
+<script type="module" src="/demos/super-pelona-bros/assets/blood-dom.d959747c25c9.js"></script>
+</body>
+</html>
